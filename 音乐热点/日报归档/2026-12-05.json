@@ -1,0 +1,6173 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T20:37:58+08:00",
+  "music": {
+    "groups": {
+      "multi": [
+        {
+          "title": "天龙八部之宿敌",
+          "artist": "许嵩",
+          "ranks": [
+            {
+              "label": "汽水热歌",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 5,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=6849381964508596226",
+          "playback": "unchecked",
+          "action": "曲目页",
+          "work_review": {
+            "original": "not_applicable",
+            "searches": [
+              "已查 B 站近期作品"
+            ],
+            "items": [
+              {
+                "url": "https://www.bilibili.com/video/BV1mpkxzrE3h/",
+                "title": "【歌曲教学】许嵩《天龙八部之宿敌》“怎么才能回到从前”",
+                "author": "阿楚声乐小课堂",
+                "published_at": "2026-12-05T18:30:00+08:00",
+                "checked_at": "2026-12-05T12:21:59.115Z",
+                "page_status": "opened",
+                "match": "same_song",
+                "evidence": "作者在原帖标题中标明许嵩《天龙八部之宿敌》，并以一句歌词为题做歌曲教学。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "我好像在哪见过你",
+          "artist": "薛之谦",
+          "ranks": [
+            {
+              "label": "汽水热歌",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 11,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 88,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=6778775242320906241",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "Always Online",
+          "artist": "林俊杰",
+          "ranks": [
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 9,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 14,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 51,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://y.qq.com/n/ryqq_v2/songDetail/001N8e5Q4Gjxda",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "恋人",
+          "artist": "李荣浩",
+          "ranks": [
+            {
+              "label": "网易云热歌",
+              "rank": 9,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 14,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 18,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://music.163.com/song?id=2600493765",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "我怀念的",
+          "artist": "孙燕姿",
+          "ranks": [
+            {
+              "label": "汽水热歌",
+              "rank": 15,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 15,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 21,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=6705014751795087362",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "开始懂了",
+          "artist": "孙燕姿",
+          "ranks": [
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 16,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 30,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 45,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://y.qq.com/n/ryqq_v2/songDetail/003PSWcB4EDl6P",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "情歌",
+          "artist": "梁静茹",
+          "ranks": [
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 19,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 26,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 69,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://y.qq.com/n/ryqq_v2/songDetail/0010BrWk2SucQr",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "雨爱",
+          "artist": "杨丞琳",
+          "ranks": [
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 20,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 28,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 47,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 个平台的 3 张榜。",
+          "url": "https://y.qq.com/n/ryqq_v2/songDetail/000rh0dE2TyUic",
+          "playback": "unchecked",
+          "action": "曲目页"
+        }
+      ],
+      "rising": [
+        {
+          "title": "谁会问我累不累（剪辑版5）",
+          "artist": "于洋",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 1 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7451592644307470377",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7451592644307470377",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索",
+              "抖音站内搜索提示登录，公开网页补查未核实近期原帖"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "Falling again （剪辑版）",
+          "artist": "Lunak",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 2 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7507219580100659994",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7507219580100659994",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "加绒摇",
+          "artist": "罗一刻",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 3 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7500022718490839846",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7500022718490839846",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "妹似青山一枝梅（剪辑版2）",
+          "artist": "小田儿",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 4 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7486396253049128999",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7486396253049128999",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "九万字（我爱你苍凉双眼留有余温）",
+          "artist": "张靓颖",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 5 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7500947992883579657",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7500947992883579657",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": [
+              {
+                "url": "https://www.bilibili.com/video/BV1AU1CzbEVE/",
+                "title": "【南珩|离十六】丨刘宇宁×张靓颖《九万字》",
+                "author": "猫妖墨",
+                "published_at": "2026-12-02T15:43:43+08:00",
+                "checked_at": "2026-12-05T12:19:34.527Z",
+                "page_status": "opened",
+                "match": "same_song",
+                "evidence": "作者在简介中注明使用刘宇宁与张靓颖合唱版《九万字》。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "燕子",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 1 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=3468651009",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "声音的隐喻",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 2 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=3468651010",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "乐园",
+          "artist": "沧桑Cang333、虎皮蛋、曲甲",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 3 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=2021379728",
+          "playback": "unchecked",
+          "action": "曲目页"
+        }
+      ],
+      "bgm": [
+        {
+          "title": "喂养回忆（剪辑版）",
+          "artist": "井迪",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7711745520856221714",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7711745520856221714",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": [
+              {
+                "url": "https://www.bilibili.com/video/BV1jp1ezsE2J/",
+                "title": "井迪 - 喂养回忆 「 爱得太重或太轻，都让我最后弄丢了你 」【動態歌詞/pīn yīn gē cí】",
+                "author": "WCYMusicStudio",
+                "published_at": "2026-12-01T20:21:02+08:00",
+                "checked_at": "2026-12-05T12:19:36.904Z",
+                "page_status": "opened",
+                "match": "same_song",
+                "evidence": "动态歌词视频的标题标明井迪《喂养回忆》，原帖未标注抖音剪辑版。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Starlight (氛围纯享版)",
+          "artist": "BlastW",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7611367330401699891",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7611367330401699891",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "ICEMAN X Timeless（5757E Remix）（剪辑版）",
+          "artist": "5757E",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7614134406065145891",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7614134406065145891",
+            "original": "unavailable",
+            "searches": [
+              "B 站搜索未返回可读作品列表",
+              "公开网页补查未核实近期原帖"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "幻昼3.0 (纯音版)",
+          "artist": "昨夜梦醒",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 6,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7603937793131841599",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7603937793131841599",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "来不及爱你-降速版",
+          "artist": "h3R3",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 11,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7541347542053636906",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7541347542053636906",
+            "original": "unavailable",
+            "searches": [
+              "已查 B 站作品搜索"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "传奇(Remix)",
+          "artist": "DJ不眠星",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 12,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7611130444843960337",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7611130444843960337",
+            "original": "unavailable",
+            "searches": [
+              "B 站搜索未返回可读作品列表",
+              "公开网页补查未核实近期原帖"
+            ],
+            "items": []
+          }
+        },
+        {
+          "title": "咏春 (氛围版)（Cover 七朵组合）",
+          "artist": "图钉姐",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 13,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7595207640864655369",
+          "playback": "unchecked",
+          "action": "原声页",
+          "work_review": {
+            "original_url": "https://www.douyin.com/music/7595207640864655369",
+            "original": "unavailable",
+            "searches": [
+              "B 站搜索未返回可读作品列表",
+              "公开网页补查未核实近期原帖"
+            ],
+            "items": []
+          }
+        }
+      ]
+    },
+    "charts": [
+      {
+        "name": "抖音热歌榜",
+        "url": "https://xingyuan.beer/board/douyin/douyin-music-hot",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "2026-12-04",
+        "compared_at": "2026-12-04T09:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "抖音",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "Peach",
+            "artists": [
+              "Submerge沦陷"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613266934335408171"
+          },
+          {
+            "rank": 2,
+            "title": "喂养回忆（剪辑版）",
+            "artists": [
+              "井迪"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://www.douyin.com/music/7711745520856221714"
+          },
+          {
+            "rank": 3,
+            "title": "Starlight (氛围纯享版)",
+            "artists": [
+              "BlastW"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7611367330401699891"
+          },
+          {
+            "rank": 4,
+            "title": "ICEMAN X Timeless（5757E Remix）（剪辑版）",
+            "artists": [
+              "5757E"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7614134406065145891"
+          },
+          {
+            "rank": 5,
+            "title": "失眠了",
+            "artists": [
+              "吴琳珂Moske"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7603751861397768208"
+          },
+          {
+            "rank": 6,
+            "title": "幻昼3.0 (纯音版)",
+            "artists": [
+              "昨夜梦醒"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7603937793131841599"
+          },
+          {
+            "rank": 7,
+            "title": "如果我一颗心被你俘虏",
+            "artists": [
+              "好久不见"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7612495195403487266"
+          },
+          {
+            "rank": 8,
+            "title": "我和你要去闻闻新鲜的春天",
+            "artists": [
+              "梦翎"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7582416301210044442"
+          },
+          {
+            "rank": 9,
+            "title": "马年进行曲",
+            "artists": [
+              "行走的荷尔蒙"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7598010257508223026"
+          },
+          {
+            "rank": 10,
+            "title": "City In Slow time",
+            "artists": [
+              "Prologue"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613365272854906896"
+          },
+          {
+            "rank": 11,
+            "title": "来不及爱你-降速版",
+            "artists": [
+              "h3R3"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7541347542053636906"
+          },
+          {
+            "rank": 12,
+            "title": "传奇(Remix)",
+            "artists": [
+              "DJ不眠星"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7611130444843960337"
+          },
+          {
+            "rank": 13,
+            "title": "咏春 (氛围版)（Cover 七朵组合）",
+            "artists": [
+              "图钉姐"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7595207640864655369"
+          },
+          {
+            "rank": 14,
+            "title": "心绪(我想要的只是你在我身边)",
+            "artists": [
+              "宇宙草"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7601122313841313793"
+          },
+          {
+            "rank": 15,
+            "title": "You And Me",
+            "artists": [
+              "Jamvana/ZEKEN"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7599573295705688065"
+          },
+          {
+            "rank": 16,
+            "title": "花间",
+            "artists": [
+              "演奏"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7577280715662919715"
+          },
+          {
+            "rank": 17,
+            "title": "别辜负眼前季节 (咏春DJ)",
+            "artists": [
+              "阿兰"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7600968849777084443"
+          },
+          {
+            "rank": 18,
+            "title": "ditto(氛围感)",
+            "artists": [
+              "@天子"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7543081193115584539"
+          },
+          {
+            "rank": 19,
+            "title": "拿下拿下（Cover 王者阿水 & 阿水）（剪辑版）",
+            "artists": [
+              "长顺"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7609557452958468123"
+          },
+          {
+            "rank": 20,
+            "title": "Someone In The Crowd(纯音乐)",
+            "artists": [
+              "BlastW"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613585934358251547"
+          },
+          {
+            "rank": 21,
+            "title": "春风吹",
+            "artists": [
+              "方大同"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/268443345864265728"
+          },
+          {
+            "rank": 22,
+            "title": "你不必是一朵花（剪辑版）",
+            "artists": [
+              "J.H.H"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7607786623845828642"
+          },
+          {
+            "rank": 23,
+            "title": "几分之几（氛围r&b）（Cover 卢广仲）（剪辑版）",
+            "artists": [
+              "PPR"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7592128372325877786"
+          },
+          {
+            "rank": 24,
+            "title": "你说我们星座不相配 (Remix)",
+            "artists": [
+              "Levn Music"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7072025486540408869"
+          },
+          {
+            "rank": 25,
+            "title": "读心术（束一个马尾束起所有伤悲）",
+            "artists": [
+              "卓文萱"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7599963494714558480"
+          },
+          {
+            "rank": 26,
+            "title": "爱要拐几个弯才来",
+            "artists": [
+              "王齐语"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7614522248834811921"
+          },
+          {
+            "rank": 27,
+            "title": "也不是谁的错",
+            "artists": [
+              "新海鹅乐队"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7598919078564907024"
+          },
+          {
+            "rank": 28,
+            "title": "here with me (Tove Ball Remix)",
+            "artists": [
+              "Tove Ball"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7439986145566492735"
+          },
+          {
+            "rank": 29,
+            "title": "光头强小曲 (DJ版)",
+            "artists": [
+              "Fkll"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7598742131261458483"
+          },
+          {
+            "rank": 30,
+            "title": "假心话",
+            "artists": [
+              "M3mo"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613334587516389428"
+          },
+          {
+            "rank": 31,
+            "title": "只愿与你长相守",
+            "artists": [
+              "空白格"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7576478680769660978"
+          },
+          {
+            "rank": 32,
+            "title": "你很哇塞(女神节版)",
+            "artists": [
+              "夏梓薰"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7189933455286601784"
+          },
+          {
+            "rank": 33,
+            "title": "Scared 2 be lonely beat（当真爱降临）（剪辑版）",
+            "artists": [
+              "Yn1jasper"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7607026727022888994"
+          },
+          {
+            "rank": 34,
+            "title": "幸福降临（剪辑版）",
+            "artists": [
+              "刘星宇"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7592875430232623144"
+          },
+          {
+            "rank": 35,
+            "title": "想看你笑想和你闹",
+            "artists": [
+              "熊志朝"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613827691881515025"
+          },
+          {
+            "rank": 36,
+            "title": "天下第一好",
+            "artists": [
+              "李小眼"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7583663202706213682"
+          },
+          {
+            "rank": 37,
+            "title": "第一天（R&B律动版）（Cover 孙燕姿）（剪辑版）",
+            "artists": [
+              "时弦Sienn"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7613262724970170420"
+          },
+          {
+            "rank": 38,
+            "title": "Memories",
+            "artists": [
+              "VodKe/Klinn"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7561263228492892211"
+          },
+          {
+            "rank": 39,
+            "title": "比比拉布 我的刀盾",
+            "artists": [
+              "阿吉野马"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7604726740271925283"
+          },
+          {
+            "rank": 40,
+            "title": "一切都在变好（生命力BGM）",
+            "artists": [
+              "Martins Garix"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7552893524178733082"
+          },
+          {
+            "rank": 41,
+            "title": "删照片 (你删了我的照片 也删了我的微信)",
+            "artists": [
+              "李承翰（C$H）/ ND姜兆轩"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7588425296078637860"
+          },
+          {
+            "rank": 42,
+            "title": "Heroes 3",
+            "artists": [
+              "VZEUS"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7592565700519020560"
+          },
+          {
+            "rank": 43,
+            "title": "左转灯 (1000 Times+1)",
+            "artists": [
+              "派偉俊/mac ova sea"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7561006047303010321"
+          },
+          {
+            "rank": 44,
+            "title": "你知道天空有多藍",
+            "artists": [
+              "椅子樂團"
+            ],
+            "prev_rank": 43,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7611207034357368848"
+          },
+          {
+            "rank": 45,
+            "title": "鼠牛功夫高",
+            "artists": [
+              "DJ小念"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7455601874746591249"
+          },
+          {
+            "rank": 46,
+            "title": "太聪明R&B版（剪辑版）",
+            "artists": [
+              "Dave"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7596326723956853558"
+          },
+          {
+            "rank": 47,
+            "title": "ぎのようなときめき（兔子般的心动） 変速 ver.（剪辑版）",
+            "artists": [
+              "鱼饼吃橘子"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7611036983691790345"
+          },
+          {
+            "rank": 48,
+            "title": "他只是经过",
+            "artists": [
+              "h3R3/高旭"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/6832151337652717581"
+          },
+          {
+            "rank": 49,
+            "title": "雨过后的风景（某年某月某个星期几）",
+            "artists": [
+              "dizzydizzo蔡诗芸"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7591805424114912010"
+          },
+          {
+            "rank": 50,
+            "title": "咏春（副歌）",
+            "artists": [
+              "梨香JZH & 口古口古"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7482770994295310374"
+          },
+          {
+            "rank": 51,
+            "title": "雨日思绪（雨の日の想い）（剪辑版2）",
+            "artists": [
+              "鱼饼吃橘子"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7614150307036416006"
+          },
+          {
+            "rank": 52,
+            "title": "我欲成冰再也无退路（剪辑版）",
+            "artists": [
+              "迷雾里的幻境"
+            ],
+            "prev_rank": 51,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7609332944956196915"
+          },
+          {
+            "rank": 53,
+            "title": "4 AM Humming",
+            "artists": [
+              "WI:ZY"
+            ],
+            "prev_rank": 52,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7614660052549388304"
+          },
+          {
+            "rank": 54,
+            "title": "够爱 (R&B版)（Cover 东城卫）（剪辑版）",
+            "artists": [
+              "大头钉"
+            ],
+            "prev_rank": 53,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7612711516403451931"
+          },
+          {
+            "rank": 55,
+            "title": "远去的列车",
+            "artists": [
+              "四熹丸子"
+            ],
+            "prev_rank": 54,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7468232856016472080"
+          },
+          {
+            "rank": 56,
+            "title": "无尽幸福",
+            "artists": [
+              "凌晨一点的莱茵猫 & 二乘"
+            ],
+            "prev_rank": 55,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7513467386999097396"
+          },
+          {
+            "rank": 57,
+            "title": "りんごなんてつまらなくないもん！（苹果才不无聊呢！）",
+            "artists": [
+              "鱼饼吃橘子"
+            ],
+            "prev_rank": 56,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7612403400110344228"
+          },
+          {
+            "rank": 58,
+            "title": "我就爱这乱七八糟的生活",
+            "artists": [
+              "2menG"
+            ],
+            "prev_rank": 57,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7610434361887885362"
+          },
+          {
+            "rank": 59,
+            "title": "Autumn Leaf",
+            "artists": [
+              "RePlus (リプラス)"
+            ],
+            "prev_rank": 58,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7330698422363686948"
+          }
+        ]
+      },
+      {
+        "name": "抖音音乐飙升榜",
+        "url": "https://xingyuan.beer/board/douyin/douyin-music-rise",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "2026-12-04",
+        "compared_at": "2026-11-27T21:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "抖音",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "谁会问我累不累（剪辑版5）",
+            "artists": [
+              "于洋"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7451592644307470377"
+          },
+          {
+            "rank": 2,
+            "title": "Falling again （剪辑版）",
+            "artists": [
+              "Lunak"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507219580100659994"
+          },
+          {
+            "rank": 3,
+            "title": "加绒摇",
+            "artists": [
+              "罗一刻"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7500022718490839846"
+          },
+          {
+            "rank": 4,
+            "title": "妹似青山一枝梅（剪辑版2）",
+            "artists": [
+              "小田儿"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7486396253049128999"
+          },
+          {
+            "rank": 5,
+            "title": "九万字（我爱你苍凉双眼留有余温）",
+            "artists": [
+              "张靓颖"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7500947992883579657"
+          },
+          {
+            "rank": 6,
+            "title": "Echo of You（剪辑版）",
+            "artists": [
+              "蓝爵醺调"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7511325370465978387"
+          },
+          {
+            "rank": 7,
+            "title": "笑一笑没烦恼（副歌）",
+            "artists": [
+              "小琢"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7451815644134639651"
+          },
+          {
+            "rank": 8,
+            "title": "亲爱的你啊（徐远书剪辑版）",
+            "artists": [
+              "徐远书"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507601606154767123"
+          },
+          {
+            "rank": 9,
+            "title": "对自己好点吧（剪辑版2）",
+            "artists": [
+              "导航哥"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7484078399695865906"
+          },
+          {
+            "rank": 10,
+            "title": "想自由(人和人的沟通)_王安宇版",
+            "artists": [
+              "王安宇"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7503001892704897807"
+          },
+          {
+            "rank": 11,
+            "title": "爱河（如果晚霞绕过火车）",
+            "artists": [
+              "ZaZaZsu"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7486495923556584204"
+          },
+          {
+            "rank": 12,
+            "title": "带你看看花花草草（剪辑版）",
+            "artists": [
+              "罗美丽"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7495006509247236122"
+          },
+          {
+            "rank": 13,
+            "title": "Deadman",
+            "artists": [
+              "蔡徐坤"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509329737476933649"
+          },
+          {
+            "rank": 14,
+            "title": "大山深处风景美（DJ版）（主歌）",
+            "artists": [
+              "晓晓"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7477222011987691532"
+          },
+          {
+            "rank": 15,
+            "title": "Got lt 5 (PHONK终章)",
+            "artists": [
+              "MKMS"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507158206863870002"
+          },
+          {
+            "rank": 16,
+            "title": "健康永远是第一（Live合唱版）（副歌）",
+            "artists": [
+              "姜雨涵"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7482401874395088947"
+          },
+          {
+            "rank": 17,
+            "title": "You Make Me Smile（主歌）",
+            "artists": [
+              "A.I.微雨"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7510005802636904499"
+          },
+          {
+            "rank": 18,
+            "title": "Chrome Reflections",
+            "artists": [
+              "Slip n' Sly"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7503637456512878608"
+          },
+          {
+            "rank": 19,
+            "title": "蹦蹦跳跳(跟我一起蹦蹦跳跳)",
+            "artists": [
+              "李昕融/付佳钰"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507911049644296208"
+          },
+          {
+            "rank": 20,
+            "title": "空荡的酒杯（丫蛋版）",
+            "artists": [
+              "丫蛋"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7491230531640757044"
+          },
+          {
+            "rank": 21,
+            "title": "月亮照山川（DJ默涵片段）",
+            "artists": [
+              "窝窝"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7492369383168346931"
+          },
+          {
+            "rank": 22,
+            "title": "sweetie girl",
+            "artists": [
+              "Luv8z"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7510173215668045839"
+          },
+          {
+            "rank": 23,
+            "title": "卡农 in Love（片段）",
+            "artists": [
+              "蔡佩轩"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7475343673207589686"
+          },
+          {
+            "rank": 24,
+            "title": "小手拉大手（神兔小P版）（剪辑版）",
+            "artists": [
+              "神兔小P"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7469427455683119145"
+          },
+          {
+            "rank": 25,
+            "title": "第一天(清新版)",
+            "artists": [
+              "猪猪"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509748808713848849"
+          },
+          {
+            "rank": 26,
+            "title": "Strawberry Cream （剪辑版）",
+            "artists": [
+              "Lunak"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7506449178214730536"
+          },
+          {
+            "rank": 27,
+            "title": "想自由(为将来的难测)_王安宇版",
+            "artists": [
+              "王安宇"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509431836771813377"
+          },
+          {
+            "rank": 28,
+            "title": "负心的你",
+            "artists": [
+              "柳欢欢"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7458101863092373530"
+          },
+          {
+            "rank": 29,
+            "title": "向前冲吧（向前出发）",
+            "artists": [
+              "蒋敦豪"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7512291473784014849"
+          },
+          {
+            "rank": 30,
+            "title": "九万字（剪辑版）",
+            "artists": [
+              "张靓颖 刘宇宁"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7502736071430196004"
+          },
+          {
+            "rank": 31,
+            "title": "好想见你一面1.2x",
+            "artists": [
+              "宁治国"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509059370757474345"
+          },
+          {
+            "rank": 32,
+            "title": "Minimal love（剪辑版）",
+            "artists": [
+              "陈言知"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7495326345988769804"
+          },
+          {
+            "rank": 33,
+            "title": "Hours（氛围版）",
+            "artists": [
+              "DLSS"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7496490698348595216"
+          },
+          {
+            "rank": 34,
+            "title": "心情好比什么都好（DJ梦东版）（副歌2）",
+            "artists": [
+              "小琢"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7459275040380143652"
+          },
+          {
+            "rank": 35,
+            "title": "零距离的思念（剪辑版）",
+            "artists": [
+              "TINY7"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7503529187983018767"
+          },
+          {
+            "rank": 36,
+            "title": "预报失灵（甜舞版）",
+            "artists": [
+              "蒋孜怡"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507586042405407515"
+          },
+          {
+            "rank": 37,
+            "title": "Kiss Kiss 莎莎（1.2剪辑版）",
+            "artists": [
+              "ANGELA"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7510159199974934544"
+          },
+          {
+            "rank": 38,
+            "title": "你如少年拉满弓（副歌）",
+            "artists": [
+              "鱼精"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7512768619731273729"
+          },
+          {
+            "rank": 39,
+            "title": "深深（DJ版副歌）",
+            "artists": [
+              "阿梨粤"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7499407694932297744"
+          },
+          {
+            "rank": 40,
+            "title": "尝过人世七分苦（热播版）",
+            "artists": [
+              "质变"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7494916226831370255"
+          },
+          {
+            "rank": 41,
+            "title": "Run",
+            "artists": [
+              "CAISEN"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7484130337095714825"
+          },
+          {
+            "rank": 42,
+            "title": "大山（剪辑版）",
+            "artists": [
+              "王睿卓"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7452996515145975825"
+          },
+          {
+            "rank": 43,
+            "title": "城北的花（架子鼓版）",
+            "artists": [
+              "王宇宙Leto/乔浚丞"
+            ],
+            "prev_rank": 43,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7481184976222849829"
+          },
+          {
+            "rank": 44,
+            "title": "100%晴天（百分百晴天）（剪辑版）",
+            "artists": [
+              "DOS BeatSpace"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7499020587487250443"
+          },
+          {
+            "rank": 45,
+            "title": "FATAL IT",
+            "artists": [
+              "Jamvana"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7508684527046248464"
+          },
+          {
+            "rank": 46,
+            "title": "亲爱的你啊（架子鼓版）",
+            "artists": [
+              "任素汐"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7499414777794628389"
+          },
+          {
+            "rank": 47,
+            "title": "吹吹风（片段）",
+            "artists": [
+              "鹿晗"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7497965849104599041"
+          },
+          {
+            "rank": 48,
+            "title": "笛韵山谷（国风纯音乐）（剪辑版4）",
+            "artists": [
+              "刘宗胜"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7510152542966564873"
+          },
+          {
+            "rank": 49,
+            "title": "一花一草一风景",
+            "artists": [
+              "罗美丽"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7456982282943858739"
+          },
+          {
+            "rank": 50,
+            "title": "风铃",
+            "artists": [
+              "Wwk"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7501655625483749403"
+          },
+          {
+            "rank": 51,
+            "title": "姬芽摇",
+            "artists": [
+              "罗一刻"
+            ],
+            "prev_rank": 51,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7495326928862333705"
+          },
+          {
+            "rank": 52,
+            "title": "Turbo（PHONK)（剪辑版）",
+            "artists": [
+              "Tamboss"
+            ],
+            "prev_rank": 52,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7510162556623800336"
+          },
+          {
+            "rank": 53,
+            "title": "那些喊给天空的（氛围版）",
+            "artists": [
+              "黄子弘凡"
+            ],
+            "prev_rank": 53,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7497590497452641050"
+          },
+          {
+            "rank": 54,
+            "title": "Deadman（剪辑版1）",
+            "artists": [
+              "蔡徐坤"
+            ],
+            "prev_rank": 54,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509329737476474897"
+          },
+          {
+            "rank": 55,
+            "title": "累了就抱抱自己 （剪辑版）",
+            "artists": [
+              "善善²²³"
+            ],
+            "prev_rank": 55,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507548144167602177"
+          },
+          {
+            "rank": 56,
+            "title": "好好把生活享受（主歌）",
+            "artists": [
+              "小琢"
+            ],
+            "prev_rank": 57,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7498320040048838682"
+          },
+          {
+            "rank": 57,
+            "title": "西厢寻他（0.8x）片段",
+            "artists": [
+              "slow_77"
+            ],
+            "prev_rank": 58,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7470425414512969744"
+          },
+          {
+            "rank": 58,
+            "title": "我的菜园生活(Dj翊轩版)",
+            "artists": [
+              "金莎莎"
+            ],
+            "prev_rank": 59,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7443521574224185380"
+          },
+          {
+            "rank": 59,
+            "title": "海浪、海鸥与你",
+            "artists": [
+              "AnRain安林"
+            ],
+            "prev_rank": 60,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7466886335807195151"
+          },
+          {
+            "rank": 60,
+            "title": "Used To（剪辑版）",
+            "artists": [
+              "Ray Saetta"
+            ],
+            "prev_rank": 61,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7505315006670571531"
+          },
+          {
+            "rank": 61,
+            "title": "恋夏（副歌）",
+            "artists": [
+              "雪球"
+            ],
+            "prev_rank": 62,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7497790994693326849"
+          },
+          {
+            "rank": 62,
+            "title": "我的菜园生活(Dj翊轩版)（副歌）",
+            "artists": [
+              "金莎莎"
+            ],
+            "prev_rank": 63,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7443521574224234532"
+          },
+          {
+            "rank": 63,
+            "title": "我想出去转一圈（剪辑版2）",
+            "artists": [
+              "伊然 & 晓东"
+            ],
+            "prev_rank": 64,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7447070308153018394"
+          },
+          {
+            "rank": 64,
+            "title": "在这首歌里陷入爱河",
+            "artists": [
+              "Newave.7"
+            ],
+            "prev_rank": 65,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7445209925854709775"
+          },
+          {
+            "rank": 65,
+            "title": "千万次想象（若能再相爱一场）",
+            "artists": [
+              "张杰"
+            ],
+            "prev_rank": 66,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7506431222363195393"
+          },
+          {
+            "rank": 66,
+            "title": "又活了一天（花花正式DJ版）",
+            "artists": [
+              "庄东茹（豆芽鱼）"
+            ],
+            "prev_rank": 67,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7503442568530397247"
+          },
+          {
+            "rank": 67,
+            "title": "Black（剪辑版）",
+            "artists": [
+              "E27XG_"
+            ],
+            "prev_rank": 68,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7509239787586308148"
+          },
+          {
+            "rank": 68,
+            "title": "淡水悠悠（剪辑版）",
+            "artists": [
+              "IngsY"
+            ],
+            "prev_rank": 69,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7507923963059783714"
+          },
+          {
+            "rank": 69,
+            "title": "Fall In Love At Dusk（Inst.)（剪辑版）",
+            "artists": [
+              "灵魂配乐师"
+            ],
+            "prev_rank": 70,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7461908159689820214"
+          },
+          {
+            "rank": 70,
+            "title": "我站在烈烈风中",
+            "artists": [
+              "M爷"
+            ],
+            "prev_rank": 71,
+            "is_new": false,
+            "url": "https://www.douyin.com/music/7490802550573385745"
+          }
+        ]
+      },
+      {
+        "name": "汽水热歌榜",
+        "url": "https://xingyuan.beer/board/qishui/qishui-hot",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "2026-12-03T16:00:00+08:00",
+        "compared_at": "2026-12-04T09:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "汽水",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6849381964508596226"
+          },
+          {
+            "rank": 2,
+            "title": "慌啥子嘛（赵本山版）（网剧《走马上任》推广曲）",
+            "artists": [
+              "赵本山"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707574371884632065"
+          },
+          {
+            "rank": 3,
+            "title": "Call your name",
+            "artists": [
+              "小米儿"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7688926437487249459"
+          },
+          {
+            "rank": 4,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6778775242320906241"
+          },
+          {
+            "rank": 5,
+            "title": "演员",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6778775241108752385"
+          },
+          {
+            "rank": 6,
+            "title": "我不难过",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6705065595320141825"
+          },
+          {
+            "rank": 7,
+            "title": "慢冷",
+            "artists": [
+              "李荣浩"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7128288774983550977"
+          },
+          {
+            "rank": 8,
+            "title": "红色高跟鞋",
+            "artists": [
+              "蔡健雅"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7068138081588611073"
+          },
+          {
+            "rank": 9,
+            "title": "时过境迁",
+            "artists": [
+              "苏艺馨Chency"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7688548940955781161"
+          },
+          {
+            "rank": 10,
+            "title": "茉茉",
+            "artists": [
+              "Nzwin黄跃成"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7696444848367831041"
+          },
+          {
+            "rank": 11,
+            "title": "偏爱",
+            "artists": [
+              "张芸京"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7468197025571948560"
+          },
+          {
+            "rank": 12,
+            "title": "哪里都是你",
+            "artists": [
+              "队长"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6750912838417516546"
+          },
+          {
+            "rank": 13,
+            "title": "心墙",
+            "artists": [
+              "郭静"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7169644136629274663"
+          },
+          {
+            "rank": 14,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6726058369783711745"
+          },
+          {
+            "rank": 15,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6705014751795087362"
+          },
+          {
+            "rank": 16,
+            "title": "你不该权衡利弊",
+            "artists": [
+              "Popsicle"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7674873487907670054"
+          },
+          {
+            "rank": 17,
+            "title": "雪下的时候",
+            "artists": [
+              "乔佳旭"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7554592201637693467"
+          },
+          {
+            "rank": 18,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7436998767289845777"
+          },
+          {
+            "rank": 19,
+            "title": "연애의 조건 (Love Options)",
+            "artists": [
+              "BESTie"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6870951710504781825"
+          },
+          {
+            "rank": 20,
+            "title": "小半",
+            "artists": [
+              "陈粒"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7079108541549643812"
+          },
+          {
+            "rank": 21,
+            "title": "我好想你",
+            "artists": [
+              "苏打绿"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6738435351683041282"
+          },
+          {
+            "rank": 22,
+            "title": "可不可以",
+            "artists": [
+              "张紫豪"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7296021946923141122"
+          },
+          {
+            "rank": 23,
+            "title": "雨过后的风景",
+            "artists": [
+              "Dizzy Dizzo (蔡诗芸)"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7634441185327745025"
+          },
+          {
+            "rank": 24,
+            "title": "天外来物",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6850116360324810753"
+          },
+          {
+            "rank": 25,
+            "title": "遗失的心跳",
+            "artists": [
+              "萧亚轩"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6920323667041732609"
+          },
+          {
+            "rank": 26,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6990754046848010276"
+          },
+          {
+            "rank": 27,
+            "title": "失眠",
+            "artists": [
+              "Suki刘舒妤"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7574231906780137489"
+          },
+          {
+            "rank": 28,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6696408181523875842"
+          },
+          {
+            "rank": 29,
+            "title": "甲乙丙丁（你我怎么两清）",
+            "artists": [
+              "李佳薇"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7657099403009804305"
+          },
+          {
+            "rank": 30,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6704952949321238529"
+          },
+          {
+            "rank": 31,
+            "title": "小跳蛙",
+            "artists": [
+              "青蛙乐队"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7294606240070895618"
+          },
+          {
+            "rank": 32,
+            "title": "幻听",
+            "artists": [
+              "许嵩"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6849428442203555842"
+          },
+          {
+            "rank": 33,
+            "title": "海阔天空",
+            "artists": [
+              "Beyond"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6705003948140398594"
+          },
+          {
+            "rank": 34,
+            "title": "第57次取消发送",
+            "artists": [
+              "陆绮菲（菲菲公主）"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7491130229642283025"
+          },
+          {
+            "rank": 35,
+            "title": "特别的人",
+            "artists": [
+              "方大同"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6918195036836349953"
+          },
+          {
+            "rank": 36,
+            "title": "那年我十八(白老仙)",
+            "artists": [
+              "白老仙"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7711206583683991553"
+          },
+          {
+            "rank": 37,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7705267063577511990"
+          },
+          {
+            "rank": 38,
+            "title": "Letting Go",
+            "artists": [
+              "蔡健雅"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6917708258018854913"
+          },
+          {
+            "rank": 39,
+            "title": "指纹",
+            "artists": [
+              "杜宣达"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7025566199207430145"
+          },
+          {
+            "rank": 40,
+            "title": "我们俩",
+            "artists": [
+              "郭顶"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7631943856258566161"
+          },
+          {
+            "rank": 41,
+            "title": "唯一",
+            "artists": [
+              "G.E.M. 邓紫棋"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7284443920741058562"
+          },
+          {
+            "rank": 42,
+            "title": "瞬",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 43,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7255195662504740866"
+          },
+          {
+            "rank": 43,
+            "title": "其实",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6726058972337424385"
+          },
+          {
+            "rank": 44,
+            "title": "慢慢离开你",
+            "artists": [
+              "金润吉"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7431021241299666945"
+          },
+          {
+            "rank": 45,
+            "title": "风吹过",
+            "artists": [
+              "张玮"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7697529725602940979"
+          },
+          {
+            "rank": 46,
+            "title": "勇气",
+            "artists": [
+              "梁静茹"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7168833789206988838"
+          },
+          {
+            "rank": 47,
+            "title": "盛夏的果实",
+            "artists": [
+              "莫文蔚"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7168856635396327463"
+          },
+          {
+            "rank": 48,
+            "title": "碎碎念",
+            "artists": [
+              "队长"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7298661135980103682"
+          },
+          {
+            "rank": 49,
+            "title": "戒烟",
+            "artists": [
+              "李荣浩"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6704980467805849601"
+          },
+          {
+            "rank": 50,
+            "title": "最佳损友",
+            "artists": [
+              "陈奕迅"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=6733773613821855745"
+          }
+        ]
+      },
+      {
+        "name": "汽水新歌榜",
+        "url": "https://xingyuan.beer/board/qishui/qishui-new",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "2026-12-03T16:00:00+08:00",
+        "compared_at": "2026-12-04T09:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "汽水",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "慌啥子嘛（赵本山版）（网剧《走马上任》推广曲）",
+            "artists": [
+              "赵本山"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707574371884632065"
+          },
+          {
+            "rank": 2,
+            "title": "LET GO",
+            "artists": [
+              "王一博"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7714189045069498420"
+          },
+          {
+            "rank": 3,
+            "title": "越走越远",
+            "artists": [
+              "卓沅"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7712657994023061505"
+          },
+          {
+            "rank": 4,
+            "title": "那年我十八(白老仙)",
+            "artists": [
+              "白老仙"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7711206583683991553"
+          },
+          {
+            "rank": 5,
+            "title": "喂养回忆",
+            "artists": [
+              "井迪"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7711188850752407578"
+          },
+          {
+            "rank": 6,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7705267063577511990"
+          },
+          {
+            "rank": 7,
+            "title": "One Step",
+            "artists": [
+              "卓沅"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7712801362354128904"
+          },
+          {
+            "rank": 8,
+            "title": "造访人间",
+            "artists": [
+              "黄龄",
+              "Even",
+              "T.火火",
+              "听潮阁,锐霖",
+              "西瓜",
+              "听潮阁,嘎嘎",
+              "听潮阁"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707727828612171803"
+          },
+          {
+            "rank": 9,
+            "title": "浪人琵琶（我的思念似六月里的小雨）",
+            "artists": [
+              "奶酪ovo"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707115131444578355"
+          },
+          {
+            "rank": 10,
+            "title": "白日梦醒",
+            "artists": [
+              "周太初"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7711555785352267802"
+          },
+          {
+            "rank": 11,
+            "title": "慌啥子嘛",
+            "artists": [
+              "霞二姨"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7703420427733485604"
+          },
+          {
+            "rank": 12,
+            "title": "Call Your Name",
+            "artists": [
+              "Reue"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7706376617312012339"
+          },
+          {
+            "rank": 13,
+            "title": "怎么能不慌",
+            "artists": [
+              "慕安"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7709804577944406043"
+          },
+          {
+            "rank": 14,
+            "title": "hey oh",
+            "artists": [
+              "叶慕枝"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707207582944348200"
+          },
+          {
+            "rank": 15,
+            "title": "我的心早已被你宠坏",
+            "artists": [
+              "Love2U"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7706744769842808886"
+          },
+          {
+            "rank": 16,
+            "title": "牡丹亭(大梦醒 泪纵横)",
+            "artists": [
+              "孤寂诗人"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7710460210834638898"
+          },
+          {
+            "rank": 17,
+            "title": "山外山(我想去山外的山看看)",
+            "artists": [
+              "疏疏呀"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7705641976683317263"
+          },
+          {
+            "rank": 18,
+            "title": "你猜",
+            "artists": [
+              "刘回"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7709083647450777601"
+          },
+          {
+            "rank": 19,
+            "title": "惜别的海岸",
+            "artists": [
+              "情微"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7709016859211155491"
+          },
+          {
+            "rank": 20,
+            "title": "窗外的泪光（窗外照着我的月亮）",
+            "artists": [
+              "未冰释"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708609065300609065"
+          },
+          {
+            "rank": 21,
+            "title": "你答应我的事(件件没着落)",
+            "artists": [
+              "大头针Scream"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7709743656920303654"
+          },
+          {
+            "rank": 22,
+            "title": "山外山(我想去山外的山看看)",
+            "artists": [
+              "月色倾城"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707527117713492019"
+          },
+          {
+            "rank": 23,
+            "title": "你又来我梦里说爱我",
+            "artists": [
+              "慕疏禾"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7704576551175227407"
+          },
+          {
+            "rank": 24,
+            "title": "烂奇迹(慢摇版)",
+            "artists": [
+              "杨羊烊"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7705267063578003510"
+          },
+          {
+            "rank": 25,
+            "title": "也曾横刀向天笑（热门遗憾版）",
+            "artists": [
+              "Bzood"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708958378777397274"
+          },
+          {
+            "rank": 26,
+            "title": "大雨瓦解我的思念",
+            "artists": [
+              "月野",
+              "倪桑桑"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7707532588664080422"
+          },
+          {
+            "rank": 27,
+            "title": "窗外的月亮",
+            "artists": [
+              "子川"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708413918652270646"
+          },
+          {
+            "rank": 28,
+            "title": "该怎么写我",
+            "artists": [
+              "沈才华"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708715600005613604"
+          },
+          {
+            "rank": 29,
+            "title": "Sweet but Psycho Deep",
+            "artists": [
+              "4hhhi"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7704585748015548467"
+          },
+          {
+            "rank": 30,
+            "title": "公路情书",
+            "artists": [
+              "午夜调频"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7712929727904729131"
+          },
+          {
+            "rank": 31,
+            "title": "千万不要对妈妈发火",
+            "artists": [
+              "霞二姨"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7709745999604451371"
+          },
+          {
+            "rank": 32,
+            "title": "你说那时我们太幼稚",
+            "artists": [
+              "林景寻"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7706724806935332873"
+          },
+          {
+            "rank": 33,
+            "title": "你说你爱我却又狠狠伤害我（想你的话我再没有说）",
+            "artists": [
+              "萧然"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7703443105324189738"
+          },
+          {
+            "rank": 34,
+            "title": "你的浅笑",
+            "artists": [
+              "晚风纯音"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708955263697258537"
+          },
+          {
+            "rank": 35,
+            "title": "我一直在你身旁",
+            "artists": [
+              "扎西尕尔"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7704508718734362634"
+          },
+          {
+            "rank": 36,
+            "title": "偏偏喜欢你(旧日情如醉)",
+            "artists": [
+              "黄靖轩"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7708585022131046436"
+          },
+          {
+            "rank": 37,
+            "title": "你看你看月亮的脸(重鼓版)",
+            "artists": [
+              "DJ阿超"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://music.douyin.com/qishui/share/track?track_id=7705998647239034906"
+          }
+        ]
+      },
+      {
+        "name": "QQ 音乐抖音热歌榜",
+        "url": "https://y.qq.com/n/ryqq_v2/toplist/60",
+        "captured_at": "2026-12-05T20:37:56.614290+08:00",
+        "released_at": "2026-12-03",
+        "compared_at": null,
+        "status": "available",
+        "scope": "public_web_preview",
+        "platform": "QQ 音乐",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "发如雪",
+            "artists": [
+              "周杰伦"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/0027oMO61wWi55"
+          },
+          {
+            "rank": 2,
+            "title": "传奇",
+            "artists": [
+              "李健"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/00471z1Z49DUmW"
+          },
+          {
+            "rank": 3,
+            "title": "一眼万年",
+            "artists": [
+              "林俊杰"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/000yg6pd41Ysc5"
+          },
+          {
+            "rank": 4,
+            "title": "趁早",
+            "artists": [
+              "张惠妹"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Wvw4J1bEUqe"
+          },
+          {
+            "rank": 5,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/001bLkWD2EYA4P"
+          },
+          {
+            "rank": 6,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/003N7EbT2mUdPG"
+          },
+          {
+            "rank": 7,
+            "title": "晴天",
+            "artists": [
+              "周杰伦"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/0039MnYb0qxYhV"
+          },
+          {
+            "rank": 8,
+            "title": "春娇与志明",
+            "artists": [
+              "街道办GDC",
+              "欧阳耀莹"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/004Uln1G2Aunqw"
+          },
+          {
+            "rank": 9,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/001N8e5Q4Gjxda"
+          },
+          {
+            "rank": 10,
+            "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+            "artists": [
+              "EXO (엑소)"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/000tyWZD16SFVG"
+          },
+          {
+            "rank": 11,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/004VBMk71TdUuR"
+          },
+          {
+            "rank": 12,
+            "title": "夜曲",
+            "artists": [
+              "周杰伦"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/001zMQr71F1Qo8"
+          },
+          {
+            "rank": 13,
+            "title": "红尘客栈",
+            "artists": [
+              "周杰伦"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/003xv4w313tZHV"
+          },
+          {
+            "rank": 14,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/001auUcH4WQs2V"
+          },
+          {
+            "rank": 15,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/000BO3xy4fd8BJ"
+          },
+          {
+            "rank": 16,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/003PSWcB4EDl6P"
+          },
+          {
+            "rank": 17,
+            "title": "关键词",
+            "artists": [
+              "林俊杰"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/001OeHvA0NASwT"
+          },
+          {
+            "rank": 18,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/004DiVWg09UKQx"
+          },
+          {
+            "rank": 19,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/0010BrWk2SucQr"
+          },
+          {
+            "rank": 20,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ],
+            "url": "https://y.qq.com/n/ryqq_v2/songDetail/000rh0dE2TyUic"
+          }
+        ]
+      },
+      {
+        "name": "网易云热歌榜",
+        "url": "https://xingyuan.beer/board/netease/netease-hot",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "",
+        "compared_at": "2026-12-04T21:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "网易云",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "海屿你",
+            "artists": [
+              "马也_Crabbit"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1973665667"
+          },
+          {
+            "rank": 2,
+            "title": "我不难过",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=287398"
+          },
+          {
+            "rank": 3,
+            "title": "两 难",
+            "artists": [
+              "加木"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2163210456"
+          },
+          {
+            "rank": 4,
+            "title": "99",
+            "artists": [
+              "TizzyT"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2741144144"
+          },
+          {
+            "rank": 5,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=167691"
+          },
+          {
+            "rank": 6,
+            "title": "九张机",
+            "artists": [
+              "叶炫清"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2157969686"
+          },
+          {
+            "rank": 7,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2041026502"
+          },
+          {
+            "rank": 8,
+            "title": "降温",
+            "artists": [
+              "Zzh"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3453304463"
+          },
+          {
+            "rank": 9,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2600493765"
+          },
+          {
+            "rank": 10,
+            "title": "茉茉",
+            "artists": [
+              "Nzwin 黄跃成"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3448039922"
+          },
+          {
+            "rank": 11,
+            "title": "罗生门（Follow）",
+            "artists": [
+              "梨冻紧",
+              "Wiz_H张子豪"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1456890009"
+          },
+          {
+            "rank": 12,
+            "title": "연애의 조건 (LOVE OPTIONS)",
+            "artists": [
+              "BESTie"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=27867073"
+          },
+          {
+            "rank": 13,
+            "title": "玻璃",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3382908505"
+          },
+          {
+            "rank": 14,
+            "title": "如果呢",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1842728629"
+          },
+          {
+            "rank": 15,
+            "title": "还是会想你",
+            "artists": [
+              "林达浪",
+              "h3R3"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1827600686"
+          },
+          {
+            "rank": 16,
+            "title": "time machine (feat. aren park)",
+            "artists": [
+              "mj apanay",
+              "aren park"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1379918404"
+          },
+          {
+            "rank": 17,
+            "title": "甲乙丙丁 (你我怎么两清)",
+            "artists": [
+              "李佳薇"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3399839173"
+          },
+          {
+            "rank": 18,
+            "title": "于是",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1303464858"
+          },
+          {
+            "rank": 19,
+            "title": "左转灯 (1000 Times +1)",
+            "artists": [
+              "派伟俊",
+              "mac ova seas"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2755710644"
+          },
+          {
+            "rank": 20,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462903358"
+          },
+          {
+            "rank": 21,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=287063"
+          },
+          {
+            "rank": 22,
+            "title": "一半一半",
+            "artists": [
+              "Top Barry",
+              "INDEcompany"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3333988321"
+          },
+          {
+            "rank": 23,
+            "title": "红",
+            "artists": [
+              "罗言"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1918576268"
+          },
+          {
+            "rank": 24,
+            "title": "明知故犯",
+            "artists": [
+              "Max李玄"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3342319503"
+          },
+          {
+            "rank": 25,
+            "title": "雨过后的风景",
+            "artists": [
+              "Dizzy Dizzo (蔡诗芸)"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=215382"
+          },
+          {
+            "rank": 26,
+            "title": "忘不掉的你",
+            "artists": [
+              "h3R3"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1851652156"
+          },
+          {
+            "rank": 27,
+            "title": "我好想你 (苏打绿版)",
+            "artists": [
+              "苏打绿"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2652647276"
+          },
+          {
+            "rank": 28,
+            "title": "碎碎念",
+            "artists": [
+              "队长"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2097443876"
+          },
+          {
+            "rank": 29,
+            "title": "失眠",
+            "artists": [
+              "Suki刘舒妤"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=273114"
+          },
+          {
+            "rank": 30,
+            "title": "冬天又来临",
+            "artists": [
+              "罗言"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460493895"
+          },
+          {
+            "rank": 31,
+            "title": "颜色",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2701139855"
+          },
+          {
+            "rank": 32,
+            "title": "嗜好",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1391891631"
+          },
+          {
+            "rank": 33,
+            "title": "遐想",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2018733994"
+          },
+          {
+            "rank": 34,
+            "title": "特别的人",
+            "artists": [
+              "方大同"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=28403111"
+          },
+          {
+            "rank": 35,
+            "title": "把回忆拼好给你",
+            "artists": [
+              "王贰浪"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1403318151"
+          },
+          {
+            "rank": 36,
+            "title": "Hong Kong (feat. 王菲季候风)",
+            "artists": [
+              "The Weeknd"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3456047164"
+          },
+          {
+            "rank": 37,
+            "title": "小半",
+            "artists": [
+              "陈粒"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=421423806"
+          },
+          {
+            "rank": 38,
+            "title": "哪里都是你",
+            "artists": [
+              "队长"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=488249475"
+          },
+          {
+            "rank": 39,
+            "title": "唯一",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2083785152"
+          },
+          {
+            "rank": 40,
+            "title": "晚安",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 43,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1359356908"
+          },
+          {
+            "rank": 41,
+            "title": "予你",
+            "artists": [
+              "队长"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1895330088"
+          },
+          {
+            "rank": 42,
+            "title": "幻听",
+            "artists": [
+              "许嵩"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=167655"
+          },
+          {
+            "rank": 43,
+            "title": "我只能离开",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1398283847"
+          },
+          {
+            "rank": 44,
+            "title": "苦茶子",
+            "artists": [
+              "Starling8",
+              "DRODUMANA",
+              "FIVESTAR"
+            ],
+            "prev_rank": 51,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1922888354"
+          },
+          {
+            "rank": 45,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=287719"
+          },
+          {
+            "rank": 46,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1363553440"
+          },
+          {
+            "rank": 47,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=316100"
+          },
+          {
+            "rank": 48,
+            "title": "Call your name <Gv>",
+            "artists": [
+              "澤野弘之",
+              "R!N/Gemie"
+            ],
+            "prev_rank": 58,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1381723556"
+          },
+          {
+            "rank": 49,
+            "title": "再等冬天(Memories)",
+            "artists": [
+              "h3R3"
+            ],
+            "prev_rank": 53,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1927693793"
+          },
+          {
+            "rank": 50,
+            "title": "心动一半",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465201773"
+          },
+          {
+            "rank": 51,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 54,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=108485"
+          },
+          {
+            "rank": 52,
+            "title": "红色高跟鞋",
+            "artists": [
+              "蔡健雅"
+            ],
+            "prev_rank": 55,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=208902"
+          },
+          {
+            "rank": 53,
+            "title": "浆果",
+            "artists": [
+              "TINY7"
+            ],
+            "prev_rank": 52,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2015896805"
+          },
+          {
+            "rank": 54,
+            "title": "Star Crossing Night (feat. GALI)",
+            "artists": [
+              "徐明浩",
+              "GALI"
+            ],
+            "prev_rank": 57,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2740858325"
+          },
+          {
+            "rank": 55,
+            "title": "慌啥子嘛",
+            "artists": [
+              "赵本山"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461001565"
+          },
+          {
+            "rank": 56,
+            "title": "梦哑",
+            "artists": [
+              "任然"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3387477661"
+          },
+          {
+            "rank": 57,
+            "title": "回到你身边",
+            "artists": [
+              "h3R3"
+            ],
+            "prev_rank": 56,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3397415408"
+          },
+          {
+            "rank": 58,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ],
+            "prev_rank": 83,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463348970"
+          },
+          {
+            "rank": 59,
+            "title": "刻在我心底的名字",
+            "artists": [
+              "卢广仲"
+            ],
+            "prev_rank": 61,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1472921626"
+          },
+          {
+            "rank": 60,
+            "title": "锈 (我们两个都拉过勾)",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 67,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2648204040"
+          },
+          {
+            "rank": 61,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651009"
+          },
+          {
+            "rank": 62,
+            "title": "You Are All I Need",
+            "artists": [
+              "FLY COAST",
+              "二宮愛"
+            ],
+            "prev_rank": 64,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=27562048"
+          },
+          {
+            "rank": 63,
+            "title": "有我呢",
+            "artists": [
+              "郭一凡"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1400259397"
+          },
+          {
+            "rank": 64,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651010"
+          },
+          {
+            "rank": 65,
+            "title": "一样的月光",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=306665"
+          },
+          {
+            "rank": 66,
+            "title": "小胡同",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 59,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1926623288"
+          },
+          {
+            "rank": 67,
+            "title": "素颜",
+            "artists": [
+              "许嵩",
+              "何曼婷"
+            ],
+            "prev_rank": 68,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=167827"
+          },
+          {
+            "rank": 68,
+            "title": "去北极忘记你",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 60,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2601622789"
+          },
+          {
+            "rank": 69,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ],
+            "prev_rank": 65,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=254059"
+          },
+          {
+            "rank": 70,
+            "title": "有些",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 66,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1406649619"
+          },
+          {
+            "rank": 71,
+            "title": "夏夜最后的烟火",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 62,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1482867143"
+          },
+          {
+            "rank": 72,
+            "title": "慢冷 (Live)",
+            "artists": [
+              "李荣浩"
+            ],
+            "prev_rank": 86,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1969822728"
+          },
+          {
+            "rank": 73,
+            "title": "小孩",
+            "artists": [
+              "罗森涛"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=2166584564"
+          },
+          {
+            "rank": 74,
+            "title": "沦陷",
+            "artists": [
+              "贾格JuggShots"
+            ],
+            "prev_rank": 63,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2161222939"
+          },
+          {
+            "rank": 75,
+            "title": "演员",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 80,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=32507038"
+          },
+          {
+            "rank": 76,
+            "title": "时过境迁",
+            "artists": [
+              "苏艺馨Chency"
+            ],
+            "prev_rank": 69,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2078101758"
+          },
+          {
+            "rank": 77,
+            "title": "无 意",
+            "artists": [
+              "加木",
+              "Demxntia"
+            ],
+            "prev_rank": 71,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3448738711"
+          },
+          {
+            "rank": 78,
+            "title": "我想念",
+            "artists": [
+              "汪苏泷"
+            ],
+            "prev_rank": 77,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2071935674"
+          },
+          {
+            "rank": 79,
+            "title": "多远都要在一起",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ],
+            "prev_rank": 70,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=30612793"
+          },
+          {
+            "rank": 80,
+            "title": "我还想她",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 76,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=108493"
+          },
+          {
+            "rank": 81,
+            "title": "Marry",
+            "artists": [
+              "Top Barry",
+              "INDEcompany"
+            ],
+            "prev_rank": 78,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2154520553"
+          },
+          {
+            "rank": 82,
+            "title": "如果爱忘了 (live)",
+            "artists": [
+              "汪苏泷",
+              "单依纯"
+            ],
+            "prev_rank": 73,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2124385868"
+          },
+          {
+            "rank": 83,
+            "title": "富士山下",
+            "artists": [
+              "陈奕迅"
+            ],
+            "prev_rank": 72,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=65766"
+          },
+          {
+            "rank": 84,
+            "title": "爱情讯息",
+            "artists": [
+              "郭静"
+            ],
+            "prev_rank": 79,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=233888"
+          },
+          {
+            "rank": 85,
+            "title": "如果可以",
+            "artists": [
+              "韦礼安"
+            ],
+            "prev_rank": 74,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1890530891"
+          },
+          {
+            "rank": 86,
+            "title": "Letting Go",
+            "artists": [
+              "蔡健雅"
+            ],
+            "prev_rank": 75,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=208891"
+          },
+          {
+            "rank": 87,
+            "title": "你的不经意",
+            "artists": [
+              "Fozik佛子克"
+            ],
+            "prev_rank": 93,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3453962065"
+          },
+          {
+            "rank": 88,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 99,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=417859631"
+          },
+          {
+            "rank": 89,
+            "title": "玻璃",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 84,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3395949712"
+          },
+          {
+            "rank": 90,
+            "title": "你",
+            "artists": [
+              "郑润泽"
+            ],
+            "prev_rank": 82,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1406083061"
+          },
+          {
+            "rank": 91,
+            "title": "互删 (我走以后)",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 90,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3425638996"
+          },
+          {
+            "rank": 92,
+            "title": "再见太难",
+            "artists": [
+              "利得汇"
+            ],
+            "prev_rank": 85,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3416333610"
+          },
+          {
+            "rank": 93,
+            "title": "我爱你",
+            "artists": [
+              "王菲"
+            ],
+            "prev_rank": 95,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=191316"
+          },
+          {
+            "rank": 94,
+            "title": "麦恩莉",
+            "artists": [
+              "方大同"
+            ],
+            "prev_rank": 87,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=25648006"
+          },
+          {
+            "rank": 95,
+            "title": "最佳损友",
+            "artists": [
+              "陈奕迅"
+            ],
+            "prev_rank": 96,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=65800"
+          },
+          {
+            "rank": 96,
+            "title": "TAKE ME",
+            "artists": [
+              "G-DRAGON"
+            ],
+            "prev_rank": 88,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2678642318"
+          },
+          {
+            "rank": 97,
+            "title": "其实",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=27955654"
+          },
+          {
+            "rank": 98,
+            "title": "我爱你但是我要回家",
+            "artists": [
+              "ET",
+              "Happer",
+              "无面小生",
+              "口古口古"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=2647831829"
+          },
+          {
+            "rank": 99,
+            "title": "知我",
+            "artists": [
+              "国风堂",
+              "哦漏"
+            ],
+            "prev_rank": 81,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1394167216"
+          },
+          {
+            "rank": 100,
+            "title": "周旋",
+            "artists": [
+              "王以太",
+              "艾热 AIR"
+            ],
+            "prev_rank": 94,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3404238777"
+          }
+        ]
+      },
+      {
+        "name": "网易云新歌榜",
+        "url": "https://xingyuan.beer/board/netease/netease-new",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "",
+        "compared_at": "2026-12-04T21:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "网易云",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462903358"
+          },
+          {
+            "rank": 2,
+            "title": "冬天又来临",
+            "artists": [
+              "罗言"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460493895"
+          },
+          {
+            "rank": 3,
+            "title": "心动一半",
+            "artists": [
+              "Gareth.T"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465201773"
+          },
+          {
+            "rank": 4,
+            "title": "慌啥子嘛",
+            "artists": [
+              "赵本山"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461001565"
+          },
+          {
+            "rank": 5,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ],
+            "prev_rank": 5,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463348970"
+          },
+          {
+            "rank": 6,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651009"
+          },
+          {
+            "rank": 7,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651010"
+          },
+          {
+            "rank": 8,
+            "title": "DEPENDS",
+            "artists": [
+              "XG"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3455518907"
+          },
+          {
+            "rank": 9,
+            "title": "Light the night",
+            "artists": [
+              "小恐龙"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459859021"
+          },
+          {
+            "rank": 10,
+            "title": "燃 (Live)",
+            "artists": [
+              "容祖儿"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457799634"
+          },
+          {
+            "rank": 11,
+            "title": "百年好合",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651011"
+          },
+          {
+            "rank": 12,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3458269805"
+          },
+          {
+            "rank": 13,
+            "title": "Kiss My Soul (I want you kiss kiss)",
+            "artists": [
+              "Viik潘唯奇"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459354604"
+          },
+          {
+            "rank": 14,
+            "title": "譬如我 (枕头下发霉的梦)",
+            "artists": [
+              "洛天依Official",
+              "姜洄"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460564497"
+          },
+          {
+            "rank": 15,
+            "title": "污点证人 (Live)",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463213367"
+          },
+          {
+            "rank": 16,
+            "title": "Pale Moonlight",
+            "artists": [
+              "宋骏宇",
+              "S1ent"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463691189"
+          },
+          {
+            "rank": 17,
+            "title": "纯友谊",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651013"
+          },
+          {
+            "rank": 18,
+            "title": "MR.SAYLESS",
+            "artists": [
+              "THOME",
+              "黄格雷"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459350102"
+          },
+          {
+            "rank": 19,
+            "title": "1000 winters",
+            "artists": [
+              "小北LinY"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461036786"
+          },
+          {
+            "rank": 20,
+            "title": "Letting Go",
+            "artists": [
+              "那英",
+              "蔡健雅"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460509141"
+          },
+          {
+            "rank": 21,
+            "title": "小熊",
+            "artists": [
+              "金志文"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459498739"
+          },
+          {
+            "rank": 22,
+            "title": "锱铢人",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651826"
+          },
+          {
+            "rank": 23,
+            "title": "装置艺术",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468651015"
+          },
+          {
+            "rank": 24,
+            "title": "Love is Blind (Feat. Jung Kook of BTS)",
+            "artists": [
+              "Code Kunst",
+              "Jung Kook"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467756677"
+          },
+          {
+            "rank": 25,
+            "title": "白日梦醒",
+            "artists": [
+              "周太初"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464770835"
+          },
+          {
+            "rank": 26,
+            "title": "Enjoy the trip",
+            "artists": [
+              "谢帝",
+              "艾志恒Asen"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457059994"
+          },
+          {
+            "rank": 27,
+            "title": "走你",
+            "artists": [
+              "肖白_"
+            ],
+            "prev_rank": 43,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463698206"
+          },
+          {
+            "rank": 28,
+            "title": "无中生有 Ex Nihilo",
+            "artists": [
+              "HOYO-MiX",
+              "當山みれい"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3458373098"
+          },
+          {
+            "rank": 29,
+            "title": "死神在揣着玫瑰",
+            "artists": [
+              "金金金金金"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459358959"
+          },
+          {
+            "rank": 30,
+            "title": "生如歌",
+            "artists": [
+              "周深"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466457818"
+          },
+          {
+            "rank": 31,
+            "title": "回到你身边 (不插电)",
+            "artists": [
+              "h3R3"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461007770"
+          },
+          {
+            "rank": 32,
+            "title": "你猜",
+            "artists": [
+              "刘回"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462231723"
+          },
+          {
+            "rank": 33,
+            "title": "无人知晓的我",
+            "artists": [
+              "周兴哲"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464724982"
+          },
+          {
+            "rank": 34,
+            "title": "二十几",
+            "artists": [
+              "L13"
+            ],
+            "prev_rank": 60,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460136668"
+          },
+          {
+            "rank": 35,
+            "title": "Light the night（点亮夜晚）",
+            "artists": [
+              "小恐龙"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462115230"
+          },
+          {
+            "rank": 36,
+            "title": "day after day",
+            "artists": [
+              "Venoflame"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460996188"
+          },
+          {
+            "rank": 37,
+            "title": "番茄花",
+            "artists": [
+              "呆呆破"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460151405"
+          },
+          {
+            "rank": 38,
+            "title": "燃 (Live)",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457800836"
+          },
+          {
+            "rank": 39,
+            "title": "回声 (live)",
+            "artists": [
+              "曾沛慈"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463595689"
+          },
+          {
+            "rank": 40,
+            "title": "季候风1997",
+            "artists": [
+              "曾舜晞"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463361754"
+          },
+          {
+            "rank": 41,
+            "title": "爱而不得 (Live)",
+            "artists": [
+              "薛之谦",
+              "黄子弘凡"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457799633"
+          },
+          {
+            "rank": 42,
+            "title": "好不容易 (live)",
+            "artists": [
+              "毛不易",
+              "曾沛慈"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469151660"
+          },
+          {
+            "rank": 43,
+            "title": "晚风",
+            "artists": [
+              "鹿晗"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464778163"
+          },
+          {
+            "rank": 44,
+            "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+            "artists": [
+              "Don Toliver",
+              "Tame Impala",
+              "FKA twigs"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469184327"
+          },
+          {
+            "rank": 45,
+            "title": "Go Easy",
+            "artists": [
+              "Dua Lipa"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463218072"
+          },
+          {
+            "rank": 46,
+            "title": "开口前 (Live)",
+            "artists": [
+              "容祖儿",
+              "薛之谦",
+              "周深",
+              "刘宇宁",
+              "黄子弘凡",
+              "希林娜依高",
+              "陈立农",
+              "喻言",
+              "蒋敦豪",
+              "王一珩OneSD",
+              "R.E.D"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465152292"
+          },
+          {
+            "rank": 47,
+            "title": "Broken Melody",
+            "artists": [
+              "ljz329",
+              "王以太",
+              "饺子"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465504604"
+          },
+          {
+            "rank": 48,
+            "title": "花见",
+            "artists": [
+              "黄丽玲"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467208076"
+          },
+          {
+            "rank": 49,
+            "title": "这个冬天慢点冷吧",
+            "artists": [
+              "Zzh",
+              "李毅恩Lye"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462918937"
+          },
+          {
+            "rank": 50,
+            "title": "City Blue",
+            "artists": [
+              "Mili"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457169400"
+          },
+          {
+            "rank": 51,
+            "title": "Crazy For You",
+            "artists": [
+              "Lana Del Rey"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463216379"
+          },
+          {
+            "rank": 52,
+            "title": "情绪河流",
+            "artists": [
+              "金石"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461965046"
+          },
+          {
+            "rank": 53,
+            "title": "CENTERSTAGE (feat. Roy Blair)",
+            "artists": [
+              "Don Toliver",
+              "Roy Blair"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469183476"
+          },
+          {
+            "rank": 54,
+            "title": "后会友期 (综艺《后会友期》片尾曲)",
+            "artists": [
+              "许飞"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3455592377"
+          },
+          {
+            "rank": 55,
+            "title": "The Moment You Saw Me",
+            "artists": [
+              "米卡"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459147602"
+          },
+          {
+            "rank": 56,
+            "title": "NEW LIFE (feat. Ye)",
+            "artists": [
+              "Don Toliver",
+              "Kanye West"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469183478"
+          },
+          {
+            "rank": 57,
+            "title": "Calico Christmas",
+            "artists": [
+              "Lana Del Rey"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469201940"
+          },
+          {
+            "rank": 58,
+            "title": "Love Love Love (live)",
+            "artists": [
+              "刘耀文"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463596854"
+          },
+          {
+            "rank": 59,
+            "title": "MSG (feat. SZA)",
+            "artists": [
+              "Don Toliver",
+              "SZA"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469184328"
+          },
+          {
+            "rank": 60,
+            "title": "$100,000,000",
+            "artists": [
+              "Don Toliver"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469183477"
+          },
+          {
+            "rank": 61,
+            "title": "2 MUCH $ (feat. THE-DREAM)",
+            "artists": [
+              "Don Toliver",
+              "2 MUCH $ (feat. THE-DREAM)"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469183481"
+          },
+          {
+            "rank": 62,
+            "title": "雨落成湖泊",
+            "artists": [
+              "蟹饱王er"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468256538"
+          },
+          {
+            "rank": 63,
+            "title": "王座之上",
+            "artists": [
+              "段奥娟"
+            ],
+            "prev_rank": 72,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465993531"
+          },
+          {
+            "rank": 64,
+            "title": "42",
+            "artists": [
+              "莫文蔚",
+              "Karen Mok & The Masters"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468742458"
+          },
+          {
+            "rank": 65,
+            "title": "Call your name",
+            "artists": [
+              "NCTM",
+              "SHSK",
+              "GuTs",
+              "SHaDow（影）",
+              "Vex"
+            ],
+            "prev_rank": 58,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462231603"
+          },
+          {
+            "rank": 66,
+            "title": "K21 Cypher: 饶舌歌",
+            "artists": [
+              "蛋堡",
+              "国蛋",
+              "葛仲珊",
+              "李英宏",
+              "Leo王",
+              "春艳",
+              "李权哲",
+              "PUZZLEMAN",
+              "DJ MR.GIN",
+              "陳嫺靜",
+              "赵翊帆",
+              "方品融"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464739759"
+          },
+          {
+            "rank": 67,
+            "title": "一壶沸水 (Live)",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468292536"
+          },
+          {
+            "rank": 68,
+            "title": "特效药",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 51,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457879473"
+          },
+          {
+            "rank": 69,
+            "title": "花香 (live)",
+            "artists": [
+              "Tank吕建忠",
+              "曾沛慈"
+            ],
+            "prev_rank": 54,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466042934"
+          },
+          {
+            "rank": 70,
+            "title": "任天堂",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461983295"
+          },
+          {
+            "rank": 71,
+            "title": "该怎么写我",
+            "artists": [
+              "沈才华"
+            ],
+            "prev_rank": 52,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462381518"
+          },
+          {
+            "rank": 72,
+            "title": "Public Figure",
+            "artists": [
+              "Lil Tjay"
+            ],
+            "prev_rank": 53,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459752209"
+          },
+          {
+            "rank": 73,
+            "title": "不知名关系",
+            "artists": [
+              "Y55"
+            ],
+            "prev_rank": 57,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459744321"
+          },
+          {
+            "rank": 74,
+            "title": "浪漫集结体",
+            "artists": [
+              "Ghost (王琳凯)"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466277156"
+          },
+          {
+            "rank": 75,
+            "title": "很长很长的夏天",
+            "artists": [
+              "房东的猫"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3467771248"
+          },
+          {
+            "rank": 76,
+            "title": "最熟悉的陌生人 (live)",
+            "artists": [
+              "毛不易"
+            ],
+            "prev_rank": 68,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463595675"
+          },
+          {
+            "rank": 77,
+            "title": "钱没得，命一条 (feat. 雾都L4WUDU & 王齐铭WatchMe)",
+            "artists": [
+              "刀脚",
+              "王齐铭WatchMe",
+              "雾都L4WUDU"
+            ],
+            "prev_rank": 67,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464238887"
+          },
+          {
+            "rank": 78,
+            "title": "Falling Down into Dreamland",
+            "artists": [
+              "塞壬唱片-MSR",
+              "MossyStone",
+              "留声音乐"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3468204021"
+          },
+          {
+            "rank": 79,
+            "title": "渡铃",
+            "artists": [
+              "鬼面P",
+              "洛天依Official"
+            ],
+            "prev_rank": 56,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462453916"
+          },
+          {
+            "rank": 80,
+            "title": "嫉妒心",
+            "artists": [
+              "毛潇曼"
+            ],
+            "prev_rank": 73,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3458248263"
+          },
+          {
+            "rank": 81,
+            "title": "CRASH OUT",
+            "artists": [
+              "Herme4"
+            ],
+            "prev_rank": 64,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459721191"
+          },
+          {
+            "rank": 82,
+            "title": "ON调",
+            "artists": [
+              "吉他张",
+              "TOYOKI"
+            ],
+            "prev_rank": 55,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465977477"
+          },
+          {
+            "rank": 83,
+            "title": "女鞋 (Live)",
+            "artists": [
+              "颜人中"
+            ],
+            "prev_rank": 59,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460504170"
+          },
+          {
+            "rank": 84,
+            "title": "广西仔找老婆",
+            "artists": [
+              "拾音"
+            ],
+            "prev_rank": 78,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457863277"
+          },
+          {
+            "rank": 85,
+            "title": "有一位懂我",
+            "artists": [
+              "MC 张天赋"
+            ],
+            "prev_rank": 65,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466723090"
+          },
+          {
+            "rank": 86,
+            "title": "落幕曲",
+            "artists": [
+              "银河小鱼"
+            ],
+            "prev_rank": 69,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462645337"
+          },
+          {
+            "rank": 87,
+            "title": "YOLO",
+            "artists": [
+              "THOME"
+            ],
+            "prev_rank": 71,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459350104"
+          },
+          {
+            "rank": 88,
+            "title": "爱转弯（如果你不爱我）",
+            "artists": [
+              "三官庙红白事之王"
+            ],
+            "prev_rank": 62,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460069588"
+          },
+          {
+            "rank": 89,
+            "title": "仓央情歌",
+            "artists": [
+              "许飞"
+            ],
+            "prev_rank": 80,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464754830"
+          },
+          {
+            "rank": 90,
+            "title": "Renegade",
+            "artists": [
+              "THE SQUAD",
+              "IVE",
+              "PUBG"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467458577"
+          },
+          {
+            "rank": 91,
+            "title": "坏天气",
+            "artists": [
+              "游客j6jsy"
+            ],
+            "prev_rank": 98,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463698091"
+          },
+          {
+            "rank": 92,
+            "title": "小妹别慌",
+            "artists": [
+              "徐晧程徐晧程",
+              "翁杰Winjay"
+            ],
+            "prev_rank": 63,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467347212"
+          },
+          {
+            "rank": 93,
+            "title": "Cherry Candy (Edit)",
+            "artists": [
+              "Lunak"
+            ],
+            "prev_rank": 81,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460158998"
+          },
+          {
+            "rank": 94,
+            "title": "栖息地",
+            "artists": [
+              "Fozik佛子克"
+            ],
+            "prev_rank": 100,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462171336"
+          },
+          {
+            "rank": 95,
+            "title": "起着风",
+            "artists": [
+              "白色海岸The White Coast"
+            ],
+            "prev_rank": 74,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457856401"
+          },
+          {
+            "rank": 96,
+            "title": "他一定很爱你 (live)",
+            "artists": [
+              "陈楚生",
+              "周传雄"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3469151643"
+          },
+          {
+            "rank": 97,
+            "title": "IF You",
+            "artists": [
+              "Dailog"
+            ],
+            "prev_rank": 79,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3461584071"
+          },
+          {
+            "rank": 98,
+            "title": "苦甜",
+            "artists": [
+              "XMASwu(吴骜)"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3467912008"
+          },
+          {
+            "rank": 99,
+            "title": "愿与缘",
+            "artists": [
+              "王赫野",
+              "茜拉"
+            ],
+            "prev_rank": 82,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462072297"
+          },
+          {
+            "rank": 100,
+            "title": "该怎么写我",
+            "artists": [
+              "程响"
+            ],
+            "prev_rank": 66,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467083068"
+          }
+        ]
+      },
+      {
+        "name": "网易云飙升榜",
+        "url": "https://xingyuan.beer/board/netease/netease-rise",
+        "captured_at": "2026-12-05T20:05:05+08:00",
+        "released_at": "",
+        "compared_at": "2026-12-05T09:40:05+08:00",
+        "status": "available",
+        "scope": null,
+        "platform": "网易云",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 1,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651009"
+          },
+          {
+            "rank": 2,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 2,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651010"
+          },
+          {
+            "rank": 3,
+            "title": "乐园",
+            "artists": [
+              "沧桑Cang333",
+              "虎皮蛋",
+              "曲甲"
+            ],
+            "prev_rank": 3,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2021379728"
+          },
+          {
+            "rank": 4,
+            "title": "百年好合",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 4,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651011"
+          },
+          {
+            "rank": 5,
+            "title": "纯友谊",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 6,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651013"
+          },
+          {
+            "rank": 6,
+            "title": "Pale Moonlight",
+            "artists": [
+              "宋骏宇",
+              "S1ent"
+            ],
+            "prev_rank": 7,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463691189"
+          },
+          {
+            "rank": 7,
+            "title": "装置艺术",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 8,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651015"
+          },
+          {
+            "rank": 8,
+            "title": "遗失的灵魂",
+            "artists": [
+              "徐佳莹"
+            ],
+            "prev_rank": 9,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468651016"
+          },
+          {
+            "rank": 9,
+            "title": "二十几",
+            "artists": [
+              "L13"
+            ],
+            "prev_rank": 10,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460136668"
+          },
+          {
+            "rank": 10,
+            "title": "好不容易 (live)",
+            "artists": [
+              "毛不易",
+              "曾沛慈"
+            ],
+            "prev_rank": 11,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469151660"
+          },
+          {
+            "rank": 11,
+            "title": "走你",
+            "artists": [
+              "肖白_"
+            ],
+            "prev_rank": 12,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463698206"
+          },
+          {
+            "rank": 12,
+            "title": "Sorry I Don't",
+            "artists": [
+              "Kira"
+            ],
+            "prev_rank": 13,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3453989624"
+          },
+          {
+            "rank": 13,
+            "title": "Love You Till the End",
+            "artists": [
+              "PPF"
+            ],
+            "prev_rank": 14,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3435097015"
+          },
+          {
+            "rank": 14,
+            "title": "九张机",
+            "artists": [
+              "叶炫清"
+            ],
+            "prev_rank": 15,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2157969686"
+          },
+          {
+            "rank": 15,
+            "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+            "artists": [
+              "Don Toliver",
+              "Tame Impala",
+              "FKA twigs"
+            ],
+            "prev_rank": 16,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469184327"
+          },
+          {
+            "rank": 16,
+            "title": "cant wait you",
+            "artists": [
+              "Herme4",
+              "Zy"
+            ],
+            "prev_rank": 17,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462482552"
+          },
+          {
+            "rank": 17,
+            "title": "CENTERSTAGE (feat. Roy Blair)",
+            "artists": [
+              "Don Toliver",
+              "Roy Blair"
+            ],
+            "prev_rank": 18,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469183476"
+          },
+          {
+            "rank": 18,
+            "title": "就让风吹啊吹",
+            "artists": [
+              "ZT"
+            ],
+            "prev_rank": 19,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465204692"
+          },
+          {
+            "rank": 19,
+            "title": "小熊",
+            "artists": [
+              "金志文"
+            ],
+            "prev_rank": 20,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3459498739"
+          },
+          {
+            "rank": 20,
+            "title": "MSG (feat. SZA)",
+            "artists": [
+              "Don Toliver",
+              "SZA"
+            ],
+            "prev_rank": 21,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469184328"
+          },
+          {
+            "rank": 21,
+            "title": "Calico Christmas",
+            "artists": [
+              "Lana Del Rey"
+            ],
+            "prev_rank": 22,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469201940"
+          },
+          {
+            "rank": 22,
+            "title": "NEW LIFE (feat. Ye)",
+            "artists": [
+              "Don Toliver",
+              "Kanye West"
+            ],
+            "prev_rank": 23,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469183478"
+          },
+          {
+            "rank": 23,
+            "title": "99",
+            "artists": [
+              "TizzyT"
+            ],
+            "prev_rank": 24,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2741144144"
+          },
+          {
+            "rank": 24,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 25,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462903358"
+          },
+          {
+            "rank": 25,
+            "title": "2 MUCH $ (feat. THE-DREAM)",
+            "artists": [
+              "Don Toliver",
+              "2 MUCH $ (feat. THE-DREAM)"
+            ],
+            "prev_rank": 26,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469183481"
+          },
+          {
+            "rank": 26,
+            "title": "$100,000,000",
+            "artists": [
+              "Don Toliver"
+            ],
+            "prev_rank": 27,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469183477"
+          },
+          {
+            "rank": 27,
+            "title": "一点点喜欢",
+            "artists": [
+              "邓福如 AFÜ"
+            ],
+            "prev_rank": 28,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=227693"
+          },
+          {
+            "rank": 28,
+            "title": "Falling Down into Dreamland",
+            "artists": [
+              "塞壬唱片-MSR",
+              "MossyStone",
+              "留声音乐"
+            ],
+            "prev_rank": 29,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468204021"
+          },
+          {
+            "rank": 29,
+            "title": "Love is Blind (Feat. Jung Kook of BTS)",
+            "artists": [
+              "Code Kunst",
+              "Jung Kook"
+            ],
+            "prev_rank": 30,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467756677"
+          },
+          {
+            "rank": 30,
+            "title": "江南雪",
+            "artists": [
+              "礼越"
+            ],
+            "prev_rank": 31,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2161991028"
+          },
+          {
+            "rank": 31,
+            "title": "一壶沸水 (Live)",
+            "artists": [
+              "薛之谦"
+            ],
+            "prev_rank": 32,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468292536"
+          },
+          {
+            "rank": 32,
+            "title": "苦甜",
+            "artists": [
+              "XMASwu(吴骜)"
+            ],
+            "prev_rank": 33,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467912008"
+          },
+          {
+            "rank": 33,
+            "title": "雨落成湖泊",
+            "artists": [
+              "蟹饱王er"
+            ],
+            "prev_rank": 34,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468256538"
+          },
+          {
+            "rank": 34,
+            "title": "42",
+            "artists": [
+              "莫文蔚",
+              "Karen Mok & The Masters"
+            ],
+            "prev_rank": 35,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468742458"
+          },
+          {
+            "rank": 35,
+            "title": "碎玻璃",
+            "artists": [
+              "7Sharp小朱",
+              "绵阳STAR"
+            ],
+            "prev_rank": 36,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468228028"
+          },
+          {
+            "rank": 36,
+            "title": "Sunburn",
+            "artists": [
+              "Brian Cheng"
+            ],
+            "prev_rank": 37,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2635250005"
+          },
+          {
+            "rank": 37,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ],
+            "prev_rank": 38,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463348970"
+          },
+          {
+            "rank": 38,
+            "title": "很长很长的夏天",
+            "artists": [
+              "房东的猫"
+            ],
+            "prev_rank": 39,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467771248"
+          },
+          {
+            "rank": 39,
+            "title": "他一定很爱你 (live)",
+            "artists": [
+              "陈楚生",
+              "周传雄"
+            ],
+            "prev_rank": 40,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469151643"
+          },
+          {
+            "rank": 40,
+            "title": "布尔斯特",
+            "artists": [
+              "时光乐旅"
+            ],
+            "prev_rank": 41,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3451419869"
+          },
+          {
+            "rank": 41,
+            "title": "谢谢一辈子",
+            "artists": [
+              "成龙"
+            ],
+            "prev_rank": 42,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1334270252"
+          },
+          {
+            "rank": 42,
+            "title": "Dementia",
+            "artists": [
+              "SuperA邓艺菲",
+              "LÜCY",
+              "Demxntia",
+              "brody"
+            ],
+            "prev_rank": 44,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3456687335"
+          },
+          {
+            "rank": 43,
+            "title": "吻得太逼真",
+            "artists": [
+              "张敬轩"
+            ],
+            "prev_rank": 45,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=5249178"
+          },
+          {
+            "rank": 44,
+            "title": "SaWaDiKa",
+            "artists": [
+              "LISA"
+            ],
+            "prev_rank": 46,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3431021704"
+          },
+          {
+            "rank": 45,
+            "title": "想起你失去你",
+            "artists": [
+              "槑槑MEIMEI乐队"
+            ],
+            "prev_rank": 47,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2029308796"
+          },
+          {
+            "rank": 46,
+            "title": "那年夏天",
+            "artists": [
+              "许飞"
+            ],
+            "prev_rank": 48,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=350815"
+          },
+          {
+            "rank": 47,
+            "title": "带我走 (live)",
+            "artists": [
+              "万妮达Vinida Weng",
+              "尤长靖"
+            ],
+            "prev_rank": 49,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469153367"
+          },
+          {
+            "rank": 48,
+            "title": "牡丹亭",
+            "artists": [
+              "平生不晚"
+            ],
+            "prev_rank": 50,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3455607832"
+          },
+          {
+            "rank": 49,
+            "title": "阿司匹林 (Live)",
+            "artists": [
+              "王以太"
+            ],
+            "prev_rank": 51,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3450964927"
+          },
+          {
+            "rank": 50,
+            "title": "Phonekisses&Can we kiss forever (Mashup Mix)",
+            "artists": [
+              "诅咒之翼·Cursewing"
+            ],
+            "prev_rank": 52,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465623819"
+          },
+          {
+            "rank": 51,
+            "title": "坏女孩",
+            "artists": [
+              "徐良",
+              "小凌"
+            ],
+            "prev_rank": 53,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=174956"
+          },
+          {
+            "rank": 52,
+            "title": "亚海悬城",
+            "artists": [
+              "BOBBYNOPEACE"
+            ],
+            "prev_rank": 54,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467604017"
+          },
+          {
+            "rank": 53,
+            "title": "還好你在身邊",
+            "artists": [
+              "椅子乐团 The Chairs"
+            ],
+            "prev_rank": 55,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463365767"
+          },
+          {
+            "rank": 54,
+            "title": "伞",
+            "artists": [
+              "江辰"
+            ],
+            "prev_rank": 56,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2729390570"
+          },
+          {
+            "rank": 55,
+            "title": "孤独的自由",
+            "artists": [
+              "san源"
+            ],
+            "prev_rank": 57,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468304025"
+          },
+          {
+            "rank": 56,
+            "title": "time machine (feat. aren park)",
+            "artists": [
+              "mj apanay",
+              "aren park"
+            ],
+            "prev_rank": 58,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2118572900"
+          },
+          {
+            "rank": 57,
+            "title": "生如歌",
+            "artists": [
+              "周深"
+            ],
+            "prev_rank": 59,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466457818"
+          },
+          {
+            "rank": 58,
+            "title": "PROMISE ME",
+            "artists": [
+              "陆羽",
+              "Luxx"
+            ],
+            "prev_rank": 60,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3452972351"
+          },
+          {
+            "rank": 59,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 61,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2041026502"
+          },
+          {
+            "rank": 60,
+            "title": "我不是主角吗！",
+            "artists": [
+              "洛天依Official",
+              "肖白_",
+              "苦瓜香菜兔"
+            ],
+            "prev_rank": 62,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468803227"
+          },
+          {
+            "rank": 61,
+            "title": "譬如我 (枕头下发霉的梦)",
+            "artists": [
+              "洛天依Official",
+              "姜洄"
+            ],
+            "prev_rank": 63,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3460564497"
+          },
+          {
+            "rank": 62,
+            "title": "降温",
+            "artists": [
+              "Zzh"
+            ],
+            "prev_rank": 65,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3453304463"
+          },
+          {
+            "rank": 63,
+            "title": "Christmas Came Early",
+            "artists": [
+              "LISA"
+            ],
+            "prev_rank": 66,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469086349"
+          },
+          {
+            "rank": 64,
+            "title": "The Spectre Beat",
+            "artists": [
+              "Rebe11i0N"
+            ],
+            "prev_rank": 67,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466347181"
+          },
+          {
+            "rank": 65,
+            "title": "围城",
+            "artists": [
+              "姜云升",
+              "张雪飞",
+              "Lil.Fred"
+            ],
+            "prev_rank": 69,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1361832292"
+          },
+          {
+            "rank": 66,
+            "title": "王座之上",
+            "artists": [
+              "段奥娟"
+            ],
+            "prev_rank": 70,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465993531"
+          },
+          {
+            "rank": 67,
+            "title": "我还想她",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": 71,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=108493"
+          },
+          {
+            "rank": 68,
+            "title": "玄鸟",
+            "artists": [
+              "CashTrippy"
+            ],
+            "prev_rank": 72,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2686896007"
+          },
+          {
+            "rank": 69,
+            "title": "无人知晓的我",
+            "artists": [
+              "周兴哲"
+            ],
+            "prev_rank": 73,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464724982"
+          },
+          {
+            "rank": 70,
+            "title": "古德寺的夏天没有蝉鸣",
+            "artists": [
+              "岁屿屿"
+            ],
+            "prev_rank": 74,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3393821269"
+          },
+          {
+            "rank": 71,
+            "title": "Alegria (Deep House)",
+            "artists": [
+              "Black"
+            ],
+            "prev_rank": 75,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464793285"
+          },
+          {
+            "rank": 72,
+            "title": "You Exist",
+            "artists": [
+              "salem ilese"
+            ],
+            "prev_rank": 76,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3455849260"
+          },
+          {
+            "rank": 73,
+            "title": "Yours to Break",
+            "artists": [
+              "晴天吃雪糕"
+            ],
+            "prev_rank": 77,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3467966791"
+          },
+          {
+            "rank": 74,
+            "title": "Sweet Tonight 2.0",
+            "artists": [
+              "槲寄生乐队"
+            ],
+            "prev_rank": 78,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3462358898"
+          },
+          {
+            "rank": 75,
+            "title": "hate that i made you love me (live from the eternal sunshine tour)",
+            "artists": [
+              "Ariana Grande"
+            ],
+            "prev_rank": 83,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3469164725"
+          },
+          {
+            "rank": 76,
+            "title": "ME JALO",
+            "artists": [
+              "Fuerza Regida",
+              "Grupo Frontera"
+            ],
+            "prev_rank": 79,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2658049201"
+          },
+          {
+            "rank": 77,
+            "title": "Omen（博学者之怒）",
+            "artists": [
+              "DJA乐",
+              "HiLXG"
+            ],
+            "prev_rank": 80,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3466430488"
+          },
+          {
+            "rank": 78,
+            "title": "BRE@TH//LESS",
+            "artists": [
+              "澤野弘之"
+            ],
+            "prev_rank": 81,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=29307195"
+          },
+          {
+            "rank": 79,
+            "title": "How Long",
+            "artists": [
+              "Charlie Puth"
+            ],
+            "prev_rank": 88,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=509728806"
+          },
+          {
+            "rank": 80,
+            "title": "谢谢一辈子",
+            "artists": [
+              "成龙"
+            ],
+            "prev_rank": 82,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2688785859"
+          },
+          {
+            "rank": 81,
+            "title": "With",
+            "artists": [
+              "RESCENE"
+            ],
+            "prev_rank": 89,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3457793639"
+          },
+          {
+            "rank": 82,
+            "title": "Stan",
+            "artists": [
+              "Eminem",
+              "Dido"
+            ],
+            "prev_rank": 91,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=17572422"
+          },
+          {
+            "rank": 83,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ],
+            "prev_rank": 85,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1363553440"
+          },
+          {
+            "rank": 84,
+            "title": "Infinite",
+            "artists": [
+              "Valence"
+            ],
+            "prev_rank": 92,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=461124153"
+          },
+          {
+            "rank": 85,
+            "title": "坏天气",
+            "artists": [
+              "游客j6jsy"
+            ],
+            "prev_rank": 86,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3463698091"
+          },
+          {
+            "rank": 86,
+            "title": "나의 사춘기에게",
+            "artists": [
+              "脸红的思春期"
+            ],
+            "prev_rank": 93,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=509313700"
+          },
+          {
+            "rank": 87,
+            "title": "Love You Again",
+            "artists": [
+              "韦礼安",
+              "Tension"
+            ],
+            "prev_rank": 90,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3464718345"
+          },
+          {
+            "rank": 88,
+            "title": "我们万岁",
+            "artists": [
+              "陈奕迅",
+              "eason and the duo band"
+            ],
+            "prev_rank": 94,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1323304980"
+          },
+          {
+            "rank": 89,
+            "title": "Se Me Nota (Agarrame) (Prod by B-One)",
+            "artists": [
+              "Chimbala",
+              "Omega"
+            ],
+            "prev_rank": 95,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=1839620005"
+          },
+          {
+            "rank": 90,
+            "title": "Whisper a Secret to Me",
+            "artists": [
+              "塞壬唱片-MSR",
+              "Adam Gubman"
+            ],
+            "prev_rank": 96,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3468201620"
+          },
+          {
+            "rank": 91,
+            "title": "猜不透",
+            "artists": [
+              "丁当"
+            ],
+            "prev_rank": 97,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=223732"
+          },
+          {
+            "rank": 92,
+            "title": "Take Me Hand",
+            "artists": [
+              "DAISHI DANCE",
+              "Cécile Corbel"
+            ],
+            "prev_rank": 98,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=2071452224"
+          },
+          {
+            "rank": 93,
+            "title": "足够",
+            "artists": [
+              "周星星"
+            ],
+            "prev_rank": 99,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=557667045"
+          },
+          {
+            "rank": 94,
+            "title": "出走颂",
+            "artists": [
+              "普阿山",
+              "MoonJellies"
+            ],
+            "prev_rank": 100,
+            "is_new": false,
+            "url": "https://music.163.com/song?id=3465592305"
+          },
+          {
+            "rank": 95,
+            "title": "FALLEN ANGEL",
+            "artists": [
+              "JENNIE"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3427054688"
+          },
+          {
+            "rank": 96,
+            "title": "天空之境",
+            "artists": [
+              "M3mo",
+              "失落花园_"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3466007305"
+          },
+          {
+            "rank": 97,
+            "title": "Prankstar (Feat. DPR IAN)",
+            "artists": [
+              "Code Kunst",
+              "DPR IAN"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3467757403"
+          },
+          {
+            "rank": 98,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=2039156731"
+          },
+          {
+            "rank": 99,
+            "title": "ELECTROSOULS",
+            "artists": [
+              "HARDX",
+              "NX!ZE",
+              "HRXSTAL"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3370369398"
+          },
+          {
+            "rank": 100,
+            "title": "The Lost Seasons",
+            "artists": [
+              "美波"
+            ],
+            "prev_rank": null,
+            "is_new": true,
+            "url": "https://music.163.com/song?id=3397211352"
+          }
+        ]
+      }
+    ],
+    "note": "本晚重新读取 8 张榜。各榜保留来源快照时间；作品沿用原帖实际打开时间。",
+    "pitches": [
+      {
+        "title": "天龙八部之宿敌",
+        "artist": "许嵩",
+        "source": "跨平台热歌榜",
+        "format": "唱法教学",
+        "angle": "先唱“怎么才能回到从前”，再用说话和演唱两种方式示范同一句的换气位置，最后留一遍伴奏让观众跟唱。",
+        "reason": "汽水热歌第 1，网易云热歌由第 8 升到第 5。今天已有作者单独教这句，值得测试观众是否愿意跟练；尚无同体量账号的播放基线。",
+        "work_url": "https://www.bilibili.com/video/BV1mpkxzrE3h/"
+      },
+      {
+        "title": "喂养回忆（剪辑版）",
+        "artist": "井迪",
+        "source": "抖音热歌榜",
+        "format": "翻唱改编",
+        "angle": "开场直接唱副歌第一句，接一遍只留人声的版本，让观众听清换气和尾音，再放回伴奏唱完整段。",
+        "reason": "本期新进抖音热歌榜第 2。已核实的 12 月 1 日歌词视频可用来对词；此次检索未核实近 48 小时同版翻唱，适合作为小样测试。",
+        "work_url": "https://www.bilibili.com/video/BV1jp1ezsE2J/"
+      }
+    ]
+  },
+  "topics": {
+    "items": [],
+    "note": "已读取「断网补全计划」和「梗Book」。本次尚未核实代表作原帖的近期互动，暂未收录话题。"
+  },
+  "videos": {
+    "items": [],
+    "note": "飞瓜 B 站音乐日榜返回 2 个候选，均缺少原帖链接。本次未核实同一时点的赞、评、藏、转，暂未收录。"
+  },
+  "sources": [
+    {
+      "label": "抖音热榜",
+      "url": "https://www.douyin.com/share/billboard"
+    },
+    {
+      "label": "抖音挑战榜",
+      "url": "https://xingyuan.beer/board/douyin/douyin-challenge"
+    },
+    {
+      "label": "断网补全计划",
+      "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=646732586&season_id=1737772&sort_reverse=true&page_num=1&page_size=10"
+    },
+    {
+      "label": "梗Book",
+      "url": "https://www.gengbook.com/feed.php"
+    }
+  ],
+  "notes": [
+    "断网补全计划：已读取，待核原帖。",
+    "梗Book：已读取，待核原帖。"
+  ]
+}

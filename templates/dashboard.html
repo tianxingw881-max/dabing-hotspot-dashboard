@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>大冰的小屋 · 热点工作台</title>
+<style>
+:root{--ink:#212e33;--muted:#617077;--line:#dce3df;--teal:#116d70;--wash:#e6f0ed;--paper:#f8f8f5;--white:#fff;--warm:#b44d35;--sans:"Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans)}button,input,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button{background:none;border:0}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}button:hover{background:#ecf1ee}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--teal);outline-offset:3px}[hidden]{display:none!important}
+aside{position:fixed;inset:0 auto 0 0;width:230px;background:#fcfdfb;border-right:1px solid var(--line);padding:32px 18px 20px;display:flex;flex-direction:column;z-index:2;overflow-y:auto}.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-size:23px;font-weight:800;letter-spacing:-1px;padding:0 8px;margin-bottom:40px}.logo{display:inline-flex;gap:3px;align-items:center;justify-content:center;border-radius:10px;background:var(--teal);width:32px;height:32px}.logo i{width:3px;background:white;border-radius:2px}.logo i:nth-child(1){height:8px}.logo i:nth-child(2){height:18px}.logo i:nth-child(3){height:13px}.nav-label{font-size:11px;color:var(--muted);margin:0 10px 6px}.nav-set{margin-bottom:26px}.nav-set button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;margin:2px 0;padding:10px 12px;border-radius:8px;color:#4c5d63;font-weight:550}.nav-set button[aria-current=true]{background:var(--wash);color:var(--teal);font-weight:700}.ico{width:19px;text-align:center;color:var(--teal);font:21px/1.05 "Arial",sans-serif}.side-foot{margin-top:auto;border-top:1px solid var(--line);padding:17px 8px 0;display:grid;gap:9px;font-size:13px}.side-foot a{color:#53666a}
+main{margin-left:230px;padding:32px clamp(22px,4vw,66px) 70px;max-width:1600px}h1,h2,h3,p{margin:0}.head,.tools,.boxhead,.dated,.cardtop,.footline{display:flex;align-items:center;justify-content:space-between;gap:12px}.head{margin:0 0 22px}h1{font-size:32px;letter-spacing:-1.3px}.stamp{font-size:12px;color:var(--muted)}.tools{margin:0 0 21px;flex-wrap:wrap}.tabs,.query{display:flex;align-items:center;background:#eff1ed;border:1px solid #e0e5df;border-radius:30px}.tabs{padding:3px;gap:2px}.tabs button{border-radius:23px;padding:6px 14px;color:var(--muted);font-weight:600;font-size:14px}.tabs button[aria-pressed=true]{background:var(--white);box-shadow:0 1px 3px #203a3026;color:var(--ink)}.query{gap:8px;padding:7px 12px;color:var(--muted)}.query input{background:none;border:0;outline:none;width:175px;font-size:14px}.query:focus-within{outline:2px solid var(--teal)}kbd{font:12px/1.3 monospace;border:1px solid #c7d2cc;padding:0 5px;border-radius:4px;background:white}.magnifier{width:12px;height:12px;border:1.6px solid currentColor;border-radius:50%;position:relative;margin-right:3px}.magnifier:after{content:"";position:absolute;width:6px;height:1.5px;background:currentColor;transform:rotate(45deg);top:10px;left:8px}
+.hotbox,.feed-card,.board-bar{border:1px solid var(--line);border-radius:13px;background:white}.hotbox{background:linear-gradient(125deg,white 52%,#fcf7f4);padding:17px 22px 12px}.boxhead{margin-bottom:10px}.boxhead h2{font-size:17px}.live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#bc4934;margin-right:9px}.quiet-btn{font-size:13px;color:var(--muted);border-radius:5px;padding:3px 6px}.hotrow{display:grid;grid-template-columns:24px minmax(0,1fr) auto minmax(62px,auto);align-items:center;gap:12px;padding:8px 2px;width:100%;text-align:left;border-radius:5px}.index{font-size:17px;font-weight:750;color:#75818c;font-variant-numeric:tabular-nums}.hotrow:nth-child(1) .index{color:#b74b35}.hotrow:nth-child(2) .index{color:#a8692d}.hotrow:nth-child(3) .index{color:#a18337}.hotname{font-size:16px;font-weight:650;line-height:1.45}.rmetric{font-size:12px;color:var(--muted);text-align:right}.tokens{display:flex;align-items:center}.tok{display:inline-grid;place-items:center;min-width:23px;height:23px;border-radius:50%;border:2px solid #fff;margin-left:-4px;font-size:11px;color:white;background:#506a79;font-weight:650}.tok:nth-child(3n+2){background:#ad7443}.tok:nth-child(3n){background:#738692}.dated{margin:25px 0 12px;flex-wrap:wrap}.dated>div{display:flex;align-items:center;gap:11px}.date,.board-select{border:0;background:transparent;font-weight:700;cursor:pointer}.date{font-size:19px}.toggle,.more,.board-select{border:1px solid var(--line);border-radius:18px;background:white;padding:5px 12px;font-size:13px}.toggle[aria-pressed=true]{color:var(--teal);background:var(--wash)}.count,.time,.meta,.time small{font-size:12px;color:var(--muted)}.entry{display:grid;grid-template-columns:68px minmax(0,1fr);gap:17px;position:relative;margin-bottom:13px}.entry:before{content:"";position:absolute;top:0;bottom:-14px;left:66px;width:1px;background:#dce5df}.entry:last-child:before{bottom:0}.time{padding-top:16px;font-weight:600;font-variant-numeric:tabular-nums}.time:after{content:"";position:absolute;left:62px;top:22px;width:9px;height:9px;border-radius:50%;background:var(--teal);outline:3px solid var(--paper)}.time small{display:block;font-size:10px;font-weight:400}.feed-card{padding:16px 19px;min-width:0}.feed-card:target,.feed-card.focused{border-color:var(--teal)}.cardtop{margin-bottom:6px}.origin{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}.kind{padding:1px 7px;border-radius:12px;color:#126c69;background:#eaf2ec;font-size:11px}.kind[data-cat="热梗"]{color:#916029;background:#f6efdf}.kind[data-cat="视频"]{color:#755e87;background:#f1edf6}.kind[data-cat="音乐"]{color:#536881;background:#edf2fa}.save{font-size:20px;color:#748582;line-height:1;border-radius:5px;width:28px;height:28px}.save[aria-pressed=true]{color:#9a6831}.feed-card h3{font-size:18px;line-height:1.45}.feed-card h3 a{color:var(--ink)}.body{margin:6px 0;color:#52636b;font-size:14px}.evidence{margin-top:10px;padding-top:9px;border-top:1px solid #e7ebe7;display:flex;gap:8px 15px;align-items:center;flex-wrap:wrap;font-size:12px}.note{color:#506965;margin-top:8px;font-size:13px}.board-bar{padding:12px 16px;margin-bottom:10px}.board-bar p{font-size:13px;color:var(--muted);margin-top:7px}.empty{padding:25px 5px;color:var(--muted)}.more{display:block;margin:18px auto}.mobile{display:none}
+@media(max-width:1000px){aside{width:185px;padding:24px 12px}.brand{font-size:20px}main{margin-left:185px;padding:24px}.hotbox{padding:16px}.query input{width:135px}}
+@media(max-width:720px){aside{position:static;width:100%;padding:13px 15px 6px;border:0;border-bottom:1px solid var(--line);display:block}.brand{font-size:18px;margin:0;padding:0}.logo{width:26px;height:26px}.nav-label,.cat-nav,.side-foot{display:none}.nav-set{display:flex;gap:4px;margin:8px 0 0}.nav-set button{width:auto;font-size:13px;gap:4px;padding:6px}.ico{font-size:15px}.mobile{display:inline}.head{margin-bottom:14px}main{margin:0;padding:18px 14px 46px}h1{font-size:26px}.tools{gap:9px}.query{width:100%}.query input{flex:1}.tabs{max-width:100%;overflow:auto}.tabs button{padding:5px 9px;white-space:nowrap}.entry{grid-template-columns:1fr;gap:0}.entry:before,.time:after{display:none}.time{padding:0 0 3px}.time small{display:inline;margin-left:4px}.hotrow{grid-template-columns:18px minmax(0,1fr) auto;gap:7px}.hotrow .tokens{display:none}.hotname{font-size:14px}.feed-card{padding:13px}.hotbox{padding:12px}.rmetric{font-size:11px}.stamp{font-size:11px}.dated{gap:6px}.dated>div{gap:4px}}
+.brand-tag{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--teal,#166d72);margin-top:2px}@media(max-width:720px){.brand-tag{display:inline-block;margin-left:8px;letter-spacing:.05em}}
+</style></head><body>
+<aside><div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span>热点工作台<small class="brand-tag">大冰的小屋</small></span></div>
+<p class="nav-label">内容</p><nav id="views" class="nav-set" aria-label="浏览方式"></nav>
+<div class="cat-nav"><p class="nav-label">监控分类</p><nav id="sidecats" class="nav-set" aria-label="监控分类"></nav></div>
+<footer class="side-foot"><a id="music-link">音乐选题与发布复盘 ↗</a><a id="snapshot">本期数据快照 ↓</a></footer></aside>
+<main><div class="head"><h1 id="heading">精选</h1><span id="stamp" class="stamp"></span></div>
+<div class="tools"><div class="tabs" id="cats" aria-label="筛选分类"></div><label class="query"><span class="magnifier" aria-hidden="true"></span><input id="search" type="search" aria-label="搜索热点" placeholder="搜索标题、作者、摘要…"><kbd>/</kbd></label></div>
+<section class="hotbox" id="hot"><div class="boxhead"><h2><span class="live"></span>当前热点</h2><button class="quiet-btn" id="full">完整榜单 →</button></div><div id="hotrows"></div></section>
+<div class="dated"><div><select id="day" class="date" aria-label="选择归档日期"></select><span class="count" id="count"></span></div><button id="unread" class="toggle" aria-pressed="false">○ 只看未读</button></div>
+<div id="boardbar" class="board-bar" hidden><label>来源榜单　<select class="board-select" id="board" aria-label="选择榜单"></select></label><p id="boardnote"></p></div>
+<div id="feed"></div><button class="more" id="more" hidden>加载更多</button>
+<p class="mobile"><a id="music-mobile">音乐选题与发布复盘 ↗</a>　<a id="snap-mobile">本期快照 ↓</a></p></main>
+<script type="application/json" id="data">__DASHBOARD_DATA__</script><script>
+'use strict';
+const D=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+const cats=['全部','音乐','话题','视频','热梗'], names={音乐:'热点音乐',话题:'热点话题',视频:'热点视频',热梗:'流行热梗'};
+const modes=['精选','全部热点','热点榜','本期收藏'], glyph=['ϟ','☷','♨','☆'], signs=['♫','☵','▷','✳'];
+let mode='精选',cat='全部',limit=16,onlyUnread=false,board='',focusId='',list=[];
+const stateKey='hot-workbench/v2/'+D.day+'/';
+function stored(k){try{return new Set(JSON.parse(localStorage.getItem(stateKey+k)||'[]'))}catch{return new Set()}}
+const read=stored('read'),saved=stored('saved');
+function persist(k,items){try{localStorage.setItem(stateKey+k,JSON.stringify([...items]))}catch{}}
+function node(tag,cls='',text=''){const n=document.createElement(tag);n.className=cls;n.textContent=text;return n}
+function button(txt,cls,action){const b=node('button',cls,txt);b.type='button';b.onclick=action;return b}
+function external(url,label,onVisit){const a=node('a','',label);if(/^https?:\/\//i.test(url)){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.onclick=onVisit}return a}
+function active(item){read.add(item.id);persist('read',read);if(onlyUnread)render()}
+function nav(host,label,sign,fn){const b=button('','',fn);b.append(node('span','ico',sign),document.createTextNode(label));host.append(b);return b}
+const modeButtons=modes.map((m,i)=>nav($('views'),m,glyph[i],()=>switchTo(m,'全部')));
+const sideButtons=cats.slice(1).map((c,i)=>nav($('sidecats'),names[c],signs[i],()=>switchTo('全部热点',c)));
+const tabs=cats.map(c=>{const b=button(c==='全部'?c:c==='热梗'?'热梗':names[c],'',()=>{cat=c;board='';limit=16;focusId='';render()});$('cats').append(b);return b});
+function switchTo(m,c){mode=m;cat=c;board='';limit=16;focusId='';onlyUnread=false;$('search').value='';render();window.scrollTo(0,0)}
+function platform(name){return name.match(/^(抖音|快手|微博|知乎|百度|小红书|B 站|汽水|网易云|QQ|梗Book)/)?.[0]||name}
+const badges={'抖音':['抖','#29363d'],'微博':['微','#c46336'],'知乎':['知','#4476ab'],'快手':['快','#c96b31'],'小红书':['红','#bd525f'],'网易云':['云','#ac5552'],'汽水':['汽','#497b64'],'百度':['百','#566bb1'],'B 站':['B','#a46080'],'QQ':['Q','#508975'],'梗Book':['梗','#976736']};
+function bestRank(x){const ranks=x.refs.map(r=>r.rank).filter(Number.isFinite);return ranks.length?Math.min(...ranks):Infinity}
+function sourceCount(x){return new Set(x.refs.map(r=>platform(r.name))).size}
+function stamp(t){const s=(t||'').replace('T',' ');return s.match(/\d\d:\d\d/)?.[0]||'—'}
+function dateLabel(s){const a=s.split('-');return Number(a[1])+' 月 '+Number(a[2])+' 日'}
+function searchMatch(x,q){return !q||[x.title,x.artist,x.body,x.note,x.tag,...x.refs.map(r=>[r.name,r.title,r.detail].join(' '))].join(' ').toLowerCase().includes(q)}
+function rankText(ref){return typeof ref.rank==='number'?'#'+ref.rank:(ref.rank||'')}
+function sortItems(items){return items.slice().sort((a,b)=>Number(b.feature)-Number(a.feature)||sourceCount(b)-sourceCount(a)||bestRank(a)-bestRank(b)||a.title.localeCompare(b.title,'zh-CN'))}
+function chooseTop(items){
+ const ordered=sortItems(items);if(cat!=='全部')return ordered.slice(0,5);
+ const picks=[];for(const c of ['话题','音乐','视频','热梗']){const one=(c==='视频'&&ordered.find(x=>x.tag==='已核原帖'))||(c==='热梗'&&ordered.find(x=>x.tag==='梗释义'))||ordered.find(x=>x.cat===c);if(one)picks.push(one)}
+ for(const x of ordered){if(picks.length===5)break;if(!picks.includes(x))picks.push(x)}return picks
+}
+function hotRow(x,i){
+ const b=button('','hotrow',()=>{focusId=x.id;limit=16;onlyUnread=false;render();const target=document.getElementById('item-'+x.id);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true})});
+ b.append(node('span','index',String(i+1)),node('span','hotname',x.title));
+ const tokens=node('span','tokens');for(const p of [...new Set(x.refs.map(r=>platform(r.name)))].slice(0,4)){const [l,color]=badges[p]||[p[0],'#667'];const t=node('span','tok',l);t.title=p;t.style.background=color;tokens.append(t)}
+ const count=sourceCount(x),r=x.refs[0];
+ b.append(tokens,node('span','rmetric',count>1?count+' 个平台':x.tag==='已核原帖'?'已核原帖':x.tag==='梗释义'?'梗释义':r.name+' '+rankText(r)));return b
+}
+function card(x){
+ const wrap=node('div','entry'),t=node('div','time',stamp(x.time));t.append(node('small','',x.time_label));const box=node('article','feed-card'+(focusId===x.id?' focused':''));box.id='item-'+x.id;box.tabIndex=-1;
+ const top=node('div','cardtop'),org=node('div','origin'),kind=node('span','kind',x.cat);kind.dataset.cat=x.cat;
+ org.append(node('span','',x.refs[0].name),kind);if(x.tag&&x.tag!==x.cat)org.append(node('span','',x.tag));if(x.feature&&mode==='精选')org.append(node('span','','精选'));
+ const star=button(saved.has(x.id)?'★':'☆','save',()=>{if(saved.has(x.id))saved.delete(x.id);else saved.add(x.id);persist('saved',saved);render()});star.setAttribute('aria-label',(saved.has(x.id)?'取消收藏 ':'收藏 ')+x.title);star.setAttribute('aria-pressed',String(saved.has(x.id)));top.append(org,star);box.append(top);
+ const h=node('h3');const ref=mode==='热点榜'?x.refs.find(r=>r.name===board)||x.refs[0]:x.refs[0];const dest=x.extra[0]?.label==='原始报道'?x.extra[0].url:ref.url;h.append(external(dest,x.title,()=>active(x)));box.append(h);
+ const body=x.body||[x.artist,x.cat==='音乐'?'':ref.detail].filter(Boolean).join(' · ');if(body)box.append(node('p','body',body));
+ if(x.note)box.append(node('p','note',x.note));
+ const ev=node('div','evidence');for(const r of x.refs){const a=external(r.board||r.url,r.name+' '+rankText(r)+(r.delta?'　'+r.delta:''),()=>active(x));ev.append(a)}
+ for(const e of x.extra)ev.append(external(e.url,e.label+' ↗',()=>active(x)));
+ if(!x.extra.length&&x.cat==='视频')ev.append(node('small','meta',x.tag==='已核原帖'?'已核原帖':'榜单条目'));
+ box.append(ev);wrap.append(t,box);return wrap
+}
+function showFeed(){const chunk=list.slice(0,limit);$('feed').replaceChildren(...chunk.map(card));if(!chunk.length)$('feed').append(node('p','empty',mode==='本期收藏'?'本期还没有符合条件的收藏。点击条目右侧的星标即可收藏。':'当前条件下没有热点，可切换分类或调整搜索词。'));$('more').hidden=list.length<=limit}
+function render(){
+ const q=$('search').value.trim().toLowerCase();const candidates=D.items.filter(x=>(cat==='全部'||cat===x.cat)&&searchMatch(x,q));
+ $('heading').textContent=mode==='全部热点'&&cat!=='全部'?names[cat]:mode;document.title=$('heading').textContent+' · 大冰的小屋热点工作台';
+ modeButtons.forEach((b,i)=>b.setAttribute('aria-current',String(modes[i]===mode&&!(mode==='全部热点'&&cat!=='全部'))));sideButtons.forEach((b,i)=>b.setAttribute('aria-current',String(mode==='全部热点'&&cat===cats[i+1])));tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(cat===cats[i])));
+ $('hot').hidden=mode!=='精选'||!!q||onlyUnread||!candidates.length;if(!$('hot').hidden)$('hotrows').replaceChildren(...chooseTop(candidates).map(hotRow));
+ $('boardbar').hidden=mode!=='热点榜';let rows=candidates;
+ if(mode==='热点榜'){
+ const bs=D.boards.filter(b=>cat==='全部'||b.cat===cat);if(!bs.some(b=>b.name===board))board=bs[0]?.name||'';
+ $('board').replaceChildren(...bs.map(b=>new Option(b.name+' · '+b.count+' 条',b.name)));$('board').value=board;const b=bs.find(x=>x.name===board);$('boardnote').textContent=b?[b.time,b.note].filter(Boolean).join(' · '):'本期暂无该类榜单。';
+ rows=rows.flatMap(x=>x.refs.filter(r=>r.name===board).map(r=>({...x,title:r.title||x.title,refs:[r]}))).sort((a,b)=>(Number(a.refs[0].rank)||0)-(Number(b.refs[0].rank)||0));
+ }else if(mode==='本期收藏')rows=rows.filter(x=>saved.has(x.id));
+ else if(mode==='精选'&&!q)rows=rows.filter(x=>x.feature||x.id===focusId);
+ if(onlyUnread)rows=rows.filter(x=>!read.has(x.id));
+ if(mode!=='热点榜')rows=rows.slice().sort((a,b)=>String(b.time).replace('T',' ').localeCompare(String(a.time).replace('T',' '))||bestRank(a)-bestRank(b));
+ list=focusId&&rows.some(x=>x.id===focusId)?[rows.find(x=>x.id===focusId),...rows.filter(x=>x.id!==focusId)]:rows;
+ $('count').textContent=new Date(D.day+'T12:00:00+08:00').toLocaleDateString('zh-CN',{weekday:'long',timeZone:'Asia/Shanghai'})+' · '+list.length+' 条';
+ $('unread').setAttribute('aria-pressed',String(onlyUnread));$('unread').textContent=(onlyUnread?'● ':'○ ')+'只看未读';showFeed()
+}
+$('full').onclick=()=>switchTo('热点榜',cat);$('more').onclick=()=>{limit+=32;showFeed()};
+$('search').oninput=()=>{limit=16;focusId='';render()};$('board').onchange=e=>{board=e.target.value;limit=16;render()};$('unread').onclick=()=>{onlyUnread=!onlyUnread;limit=16;render()};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('search').focus()}});
+$('day').replaceChildren(...D.days.map(d=>new Option(dateLabel(d),d)));$('day').value=D.day;$('day').onchange=e=>{location.href=D.prefix+'综合日报归档/'+e.target.value+'.html'};
+$('stamp').textContent='归档于 '+D.day.slice(5).replace('-','/')+' '+stamp(D.published);
+for(const id of ['snapshot','snap-mobile'])$(id).href=D.prefix+'综合日报归档/'+D.day+'.json';
+for(const id of ['music-link','music-mobile'])$(id).href=D.prefix+'音乐热点/热点监控工作台.html#date='+D.day+'&panel=music';
+render();
+</script></body></html>
